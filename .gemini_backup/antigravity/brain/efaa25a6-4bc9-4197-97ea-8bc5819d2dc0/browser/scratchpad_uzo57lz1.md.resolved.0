@@ -1,7 +1,0 @@
-# Task: Connect Vercel to GitHub and verify deployment
-
-- [x] Go to Vercel Git settings page
-- [x] Connect 'AppControlHorario' repository
-- [ ] Go to Deployments tab
-- [ ] Verify/Wait for deployment of 'fix: layout responsivity on desktop and tablets'
-- [x] Capture screenshot of connection status

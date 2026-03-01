@@ -1,7 +1,0 @@
-# Environment Setup for MCP Server
-
-- [ ] Check and install Git
-- [ ] Check and install Node.js (v22+)
-- [ ] Check and install Python (3.11 or 3.12) and configure PATH
-- [ ] Check Google Chrome installation
-- [ ] Final check: Verify versions of Git, Node.js, and Python

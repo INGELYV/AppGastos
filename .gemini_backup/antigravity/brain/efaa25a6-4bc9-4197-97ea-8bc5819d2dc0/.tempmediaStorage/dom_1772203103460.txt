@@ -1,9 +1,0 @@
-[0] (500,759)<div  />
-	Crear Cuenta
-	Regístrate para comenzar
-	[1] (500,497)<label class='form-label'>Nombre Completo />
-	[2] (500,579)<input class='form-input' id='reg-name' placeholder='Tu nombre completo' />
-	[3] (500,685)<label class='form-label'>Email />
-	[4] (500,767)<input class='form-input' id='reg-email' placeholder='tu@email.com' />
-	Contraseña
-	[5] (620,956)<button class='input-action' />

@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Gemini / Local AI
+.gemini
+.gemini_backup
+.agent
+_agent
+.agents
+_agents
+.tempmediaStorage

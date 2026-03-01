@@ -1,6 +1,0 @@
-{
-  "artifactType": "ARTIFACT_TYPE_WALKTHROUGH",
-  "summary": "Complete walkthrough of the INGELYV SPA website deployment including: file uploads via FTP (11 files), DNS record changes in cPanel Zone Editor (deleted Odoo CNAME, added A records), and visual verification of the live site.",
-  "updatedAt": "2026-02-20T07:19:57.153558400Z",
-  "version": "1"
-}

@@ -1,6 +1,0 @@
-{
-  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
-  "summary": "Plan to fix the administrator access issue where the user is seeing the employee dashboard despite using the admin email.",
-  "updatedAt": "2026-02-28T03:45:14.819067900Z",
-  "version": "2"
-}

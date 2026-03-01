@@ -1,5 +1,0 @@
-{
-  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
-  "summary": "Plan for deploying the new INGELYV SPA website to WebHost Chile by logging into the client panel, accessing cPanel/File Manager, backing up old files, and uploading the new site files.",
-  "updatedAt": "2026-02-20T04:21:22.892775Z"
-}

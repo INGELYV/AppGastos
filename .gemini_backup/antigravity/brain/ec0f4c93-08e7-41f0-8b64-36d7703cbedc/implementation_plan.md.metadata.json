@@ -1,6 +1,0 @@
-{
-  "artifactType":  "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
-  "summary":  "Implementation plan for the Administrator 'Master Data View', providing full-table access, filtering, and export to CSV functionality. This will allow the administrator to work with historical data efficiently.",
-  "updatedAt":  "2026-02-28T16:30:11.990794400Z",
-  "version":  "1"
-}
