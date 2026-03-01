@@ -1,0 +1,27 @@
+# Tasks for Execution of SQL in Supabase
+
+- [ ] Log in to Supabase and navigate to the `AppControlHorario` project.
+- [ ] Go to the SQL Editor.
+- [ ] Create a "New query" or use an existing one.
+- [ ] Execute the provided SQL code:
+    ```sql
+    ALTER TABLE profiles ADD COLUMN IF NOT EXISTS role TEXT NOT NULL DEFAULT 'employee' CHECK (role IN ('employee', 'admin'));
+
+    CREATE OR REPLACE FUNCTION public.handle_new_user()
+    RETURNS TRIGGER AS $$
+    BEGIN
+        INSERT INTO public.profiles (id, full_name, role)
+        VALUES (
+            NEW.id, 
+            COALESCE(NEW.raw_user_meta_data->>'full_name', ''),
+            CASE WHEN NEW.email = 'ingelyv@gmail.com' THEN 'admin' ELSE 'employee' END
+        );
+        RETURN NEW;
+    END;
+    $$ LANGUAGE plpgsql SECURITY DEFINER;
+
+    UPDATE profiles SET role = 'admin' WHERE id IN (
+        SELECT id FROM auth.users WHERE email = 'ingelyv@gmail.com'
+    );
+    ```
+- [ ] Verify the execution and take a screenshot.

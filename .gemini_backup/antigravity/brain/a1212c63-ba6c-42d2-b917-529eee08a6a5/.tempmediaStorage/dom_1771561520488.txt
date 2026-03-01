@@ -1,0 +1,141 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (30,33)<a href='../index.html' id='lnkHeaderHome' />
+	[1] (28,35)<img  />
+Administrador de archivos
+[2] (659,34)<label id='lblSearch'>Buscar />
+[3] (724,35)<select class='form-control input-sm' id='searchdir' />
+[4] (780,34)<label id='lblFor'>for />
+[5] (840,35)<input class='form-control input-sm' id='searchbox' />
+[6] (903,35)<input class='btn btn-sm btn-primary' id='btnSearch' />
+[7] (959,35)<a class='btn btn-sm btn-default' href='javascript:void(0)' id='btnSettings'>Configuración />
+	[8] (933,36)<span  />
+[9] (30,92)<li id='action-newfile' />
+	[10] (30,92)<a class='btn btn-link' href='javascript:void(0)' title='Nuevo archivo'>Archivo />
+		[11] (13,91)<span  />
+[12] (91,92)<li id='action-newfolder' />
+	[13] (91,92)<a class='btn btn-link' href='javascript:void(0)' title='Nueva carpeta'>Carpeta />
+		[14] (73,91)<span  />
+[15] (149,92)<li id='action-copy' />
+	[16] (149,92)<a class='btn btn-link' href='copymove.html.tt' id='actionCopy' title='Copiar'>Copiar />
+		[17] (134,92)<i  />
+[18] (204,92)<li id='action-move' />
+	[19] (204,92)<a class='btn btn-link' href='copymove.html.tt' id='actionMove' title='Mover archivo'>Mover />
+		[20] (189,91)<span  />
+[21] (260,92)<li id='action-upload' />
+	[22] (260,92)<a class='btn btn-link' href='javascript:void(0)' title='Cargar'>Cargar />
+		[23] (244,92)<i  />
+[24] (323,92)<li class='disabled' id='action-download'>Descargar />
+	Descargar
+[25] (390,92)<li id='action-delete' />
+	[26] (390,92)<a class='btn btn-link' href='javascript:void(0)' title='Eliminar'>Eliminar />
+		[27] (372,91)<span  />
+[28] (457,92)<li class='divider disabled' id='action-restore'>Restaurar />
+	Restaurar
+[29] (544,92)<li id='action-rename' />
+	[30] (544,92)<a class='btn btn-link' href='javascript:void(0)' title='Cambiar nombre'>Cambiar nombre />
+		[31] (507,92)<i  />
+[32] (620,92)<li class='disabled' id='action-edit'>Editar />
+	Editar
+[33] (687,92)<li class='disabled' id='action-htmledit'>Editor HTML />
+	Editor HTML
+[34] (762,92)<li id='action-chmod' />
+	[35] (762,92)<a class='btn btn-link' href='javascript:void(0)' title='Cambiar permisos'>Permisos />
+		[36] (741,92)<i  />
+[37] (818,92)<li class='divider disabled' id='action-view'>Ver />
+	Ver
+[38] (872,92)<li class='disabled' id='action-extract'>Extraer />
+	Extraer
+[39] (938,92)<li id='action-compress' />
+	[40] (938,92)<a class='btn btn-link' href='javascript:void(0)' title='Comprimir'>Comprimir />
+		[41] (914,91)<i  />
+[42] (109,146)<input class='form-control' id='location' />
+[43] (197,146)<button class='btn btn-default' id='btnGo'>Ir />
+[44] (107,199)<button class='btn btn-default btn-block' id='collapseAll'>Contraer todo />
+[45] (25,251)<td  />
+[46] (74,250)<span >(/home/ingelyvc) />
+	[47] (38,250)<span  />
+[48] (37,281)<td  />
+[49] (59,280)<span >.cagefs />
+[50] (37,311)<td  />
+[51] (59,310)<span >.caldav />
+[52] (37,341)<td  />
+[53] (67,340)<span >.cl.selector />
+[54] (37,371)<td  />
+[55] (59,370)<span >.cpanel />
+[56] (37,401)<td  />
+[57] (63,401)<span >.cphorde />
+[58] (37,432)<td  />
+[59] (68,431)<span >.htpasswds />
+[60] (37,462)<td  />
+[61] (59,461)<span >.koality />
+[62] (37,492)<td  />
+[63] (57,491)<span >.razor />
+[64] (37,522)<td  />
+[65] (70,521)<span >.softaculous />
+[66] (37,552)<td  />
+[67] (75,551)<span >.spamassassin />
+[68] (37,582)<td  />
+[69] (72,581)<span >.subaccounts />
+[70] (37,612)<td  />
+[71] (56,612)<span >.trash />
+[72] (37,642)<td  />
+[73] (51,642)<span >etc />
+[74] (37,673)<td  />
+[75] (53,672)<span >logs />
+[76] (37,703)<td  />
+mail
+[77] (37,733)<td  />
+public_ftp
+public_html
+[78] (37,793)<td  />
+[79] (50,792)<span >ssl />
+[80] (37,823)<td  />
+[81] (53,822)<span >tmp />
+[82] (245,147)<li class='disabled' id='action-home'>Inicio />
+	Inicio
+[83] (312,147)<li class='disabled' id='action-navup'>Subir un nivel />
+	Subir un nivel
+[84] (378,147)<li class='disabled' id='action-navback'>Atrás />
+	Atrás
+[85] (434,147)<li class='disabled' id='action-navnext'>Reenviar />
+	Reenviar
+[86] (512,147)<li id='action-refresh' />
+	[87] (512,147)<a class='btn btn-link' href='javascript:void(0)'>Volver a cargar />
+		[88] (479,147)<i  />
+[89] (606,147)<li id='action-selectall' />
+	[90] (606,147)<a class='btn btn-link' href='javascript:void(0)'>Seleccionar todo />
+		[91] (570,147)<i  />
+[92] (710,147)<li class='divider' id='action-unselectall' />
+	[93] (710,147)<a class='btn btn-link' href='javascript:void(0)'>Deseleccionar todo />
+		[94] (667,147)<i  />
+[95] (805,147)<li id='action-viewtrash' />
+	[96] (805,147)<a class='btn btn-link' href='javascript:void(0)' title='Ver papelera'>Ver papelera />
+		[97] (777,146)<span  />
+[98] (893,147)<li class='disabled' id='action-emptytrash'>Vaciar papelera />
+	Vaciar papelera
+[99] (429,202)<th  />
+	[100] (428,202)<div  />
+		[101] (261,202)<span  />
+			[102] (261,202)<a class='yui-dt-sortable' href='yui-dt8-href-file' title='Click to sort ascending'>Nombre />
+[103] (649,202)<th  />
+	[104] (648,202)<div  />
+		[105] (635,202)<span  />
+			[106] (635,202)<a class='yui-dt-sortable' href='yui-dt8-href-size' title='Click to sort ascending'>Tamaño />
+[107] (747,202)<th  />
+	[108] (746,202)<div  />
+		[109] (712,202)<span  />
+			[110] (712,202)<a class='yui-dt-sortable' href='yui-dt8-href-mtime' title='Click to sort ascending'>Last Modified />
+[111] (871,202)<th  />
+	[112] (871,202)<div  />
+		[113] (824,202)<span  />
+			[114] (824,202)<a class='yui-dt-sortable' href='yui-dt8-href-mimetype' title='Click to sort ascending'>Tipo />
+[115] (963,202)<th  />
+	[116] (963,202)<div  />
+		[117] (952,202)<span  />
+			[118] (952,202)<a class='yui-dt-sortable' href='yui-dt8-href-nicemode' title='Click to sort ascending'>Permisos />
+Recuperando contenido de los directorios …
+
+</current_dom>

@@ -1,0 +1,108 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Skip to content
+[0] (27,64)<button class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' />
+[1] (65,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderHome__nkA_U prc-Button-IconButton-fyge7' href='/' />
+[2] (113,64)<a class='styles-module__contextCrumb__IzGIq prc-Breadcrumbs-Item-jcraJ' href='/INGELYV' />
+	[3] (113,64)<span >INGELYV />
+[4] (211,64)<a class='styles-module__contextCrumb__IzGIq prc-Breadcrumbs-Item-jcraJ' href='/INGELYV/AppControlHorario' />
+	[5] (211,64)<span >AppControlHorario />
+[6] (620,64)<button aria-label='Search or jump to…' class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ Search-module__searchButton__aiE0a' />
+	[7] (620,64)<span  />
+		[8] (630,64)<span >Type
+to search />
+			Type
+			/
+			to search
+[9] (719,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/copilot' />
+[10] (743,64)<button aria-label='Open Copilot…' class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ CopilotItems-module__CopilotMenu__DVdfE' id='_R_54jpb_' />
+[11] (795,64)<button class='prc-Button-ButtonBase-9n-Xk GlobalCreateMenu-module__actionMenuButton__Hj_iB' id='_R_5jpb_' />
+	[12] (788,64)<span  />
+[13] (836,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/issues' />
+[14] (871,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/pulls' />
+[15] (905,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/repos' />
+[16] (939,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/notifications' />
+[17] (973,64)<button class='prc-Button-ButtonBase-9n-Xk GlobalNavUserMenu-module__anchor__Dcej6 prc-Button-IconButton-fyge7' />
+	[18] (973,64)<img  />
+Repository navigation
+[19] (45,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario' />
+	[20] (27,151)<span  />
+	[21] (55,151)<span >Code />
+[22] (116,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/issues' />
+	[23] (96,151)<span  />
+	[24] (126,151)<span >Issues />
+[25] (207,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/pulls' />
+	[26] (169,151)<span  />
+	[27] (218,151)<span >Pull requests />
+[28] (303,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/actions' />
+	[29] (279,151)<span  />
+	[30] (313,151)<span >Actions />
+[31] (386,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/projects' />
+	[32] (361,151)<span  />
+	[33] (396,151)<span >Projects />
+[34] (460,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/wiki' />
+	[35] (445,151)<span  />
+	[36] (470,151)<span >Wiki />
+[37] (535,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/security' />
+	[38] (509,151)<span  />
+	[39] (545,151)<span >Security />
+[40] (618,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/pulse' />
+	[41] (594,151)<span  />
+	[42] (628,151)<span >Insights />
+[43] (702,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/settings' />
+	[44] (677,151)<span  />
+	[45] (712,151)<span >Settings />
+[46] (129,261)<a class='d-block overflow-x-hidden color-fg-default' href='/INGELYV/AppControlHorario'>AppControlHorario />
+Public
+[47] (602,258)<button class='btn-sm btn' title='Pin this repository to your profile'>Pin />
+[48] (686,259)<div  />
+	[49] (686,259)<button aria-label='Watch: Participating in INGELYV/AppControlHorario' class='prc-Button-ButtonBase-9n-Xk NotificationsSubscriptionsMenu-module__ActionMenuButton__FVE3w' id='_r_1a_' />
+		[50] (679,259)<span  />
+			[51] (688,259)<span >Watch />
+				[52] (706,259)<span >0 />
+[53] (784,258)<button class='btn-sm btn BtnGroup-item' id='fork-button'>Fork
+0 />
+	0
+[54] (840,258)<details class='details-reset details-overlay BtnGroup-parent d-inline-block position-relative' id='my-forks-menu-1168628647' />
+	[55] (840,258)<summary aria-label='See your forks of this repository' class='btn-sm btn BtnGroup-item px-2 float-none' role='button' />
+[56] (903,258)<button aria-label='Star this repository (0)' class='js-toggler-target rounded-left-2 btn-with-aria-count btn-sm btn BtnGroup-item' />
+	[57] (904,258)<span >Star />
+	[58] (926,257)<span >0 />
+[59] (959,258)<details class='details-reset details-overlay BtnGroup-parent js-user-list-menu d-flex position-relative' id='details-user-list-1168628647-unstarred' />
+	[60] (959,258)<summary aria-label='Add this repository to a list' class='btn-sm btn BtnGroup-item px-2 float-none' role='button' />
+Set up GitHub Copilot
+Use GitHub's AI pair programmer to autocomplete suggestions as you code.
+[61] (129,625)<a class='Button--secondary Button--small Button' href='/github-copilot/signup' />
+	[62] (129,625)<span  />
+		[63] (129,625)<span >Get started with GitHub Copilot />
+Add collaborators to this repository
+Search for people using their GitHub username or email address.
+[64] (587,625)<a class='Button--secondary Button--small Button' href='/INGELYV/AppControlHorario/settings/access' />
+	[65] (587,625)<span  />
+		[66] (587,625)<span >Invite collaborators />
+Quick setup
+— if you’ve done this kind of thing before
+[67] (108,891)<a class='btn btn-sm primary' href='https://desktop.github.com'>Set up in Desktop />
+or
+[68] (233,891)<button class='BtnGroup-item btn btn-sm js-git-protocol-clone-url selected'>HTTPS />
+[69] (279,891)<button class='BtnGroup-item btn btn-sm js-git-protocol-clone-url'>SSH />
+[70] (612,891)<input aria-label='Clone URL' class='form-control input-sm input-monospace' id='empty-setup-clone-url' />
+[71] (935,891)<clipboard-copy aria-label='Copy to clipboard' class='btn btn-sm zeroclipboard-button' role='button' />
+Get started by
+[72] (174,952)<a class='Link--inTextBlock' href='/INGELYV/AppControlHorario/new/main'>creating a new file />
+or
+[73] (305,952)<a class='Link--inTextBlock' href='/INGELYV/AppControlHorario/upload'>uploading an existing file />
+.
+
+                We recommend every repository include a
+[74] (626,952)<a class='Link--inTextBlock' href='/INGELYV/AppControlHorario/new/main?readme=1'>README />
+,
+[75] (676,952)<a class='Link--inTextBlock' href='/INGELYV/AppControlHorario/new/main?filename=LICENSE.md'>LICENSE />
+,
+                and
+[76] (753,952)<a class='Link--inTextBlock' href='/INGELYV/AppControlHorario/new/main?filename=.gitignore'>.gitignore />
+.
+
+</current_dom>

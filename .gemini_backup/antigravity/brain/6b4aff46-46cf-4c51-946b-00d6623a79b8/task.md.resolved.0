@@ -1,0 +1,6 @@
+# Expand NotebookLM MCP Server Tools (7 → 32)
+
+- [/] Investigate current MCP server and SDK capabilities
+- [ ] Create implementation plan for all 32 tools
+- [ ] Implement new MCP server with all tools
+- [ ] Verify the server starts and tools are registered

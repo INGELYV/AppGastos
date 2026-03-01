@@ -1,0 +1,12 @@
+[0] (500,572)<div  />
+	Bienvenido de vuelta
+	Inicia sesión para continuar
+	[1] (500,473)<label class='form-label'>Email />
+	[2] (500,548)<input class='form-input' id='login-email' placeholder='tu@email.com' />
+	[3] (500,645)<label class='form-label'>Contraseña />
+	[4] (500,721)<input class='form-input' id='login-password' placeholder='••••••••' />
+	[5] (620,721)<button aria-label='Mostrar' class='input-action' />
+	[6] (564,811)<a class='auth-link' href='/forgot-password'>¿Olvidaste tu contraseña? />
+	[7] (500,894)<button class='btn btn-primary btn-full'>Iniciar Sesión />
+	¿No tienes cuenta?
+	Crear cuenta

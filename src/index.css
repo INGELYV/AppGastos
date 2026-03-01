@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #0a0a0a;
+  --color-accent: #FFD60A;
+}
+
+@layer base {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ffffff;
+    --accent: #FFD60A;
+    --border-color: #333333;
+    --panel-bg: #1a1a1a;
+  }
+
+  :root.light {
+    --background: #f3f4f6;
+    --foreground: #111827;
+    --accent: #e5c009;
+    --border-color: #e5e7eb;
+    --panel-bg: #ffffff;
+  }
+
+  html,
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    transition: background-color 0.3s, color 0.3s;
+    @apply antialiased min-h-screen font-sans;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-black/40 backdrop-blur-md border border-white/10;
+  }
+
+  .light .glass {
+    @apply bg-white/80 backdrop-blur-md border border-black/10;
+  }
+}

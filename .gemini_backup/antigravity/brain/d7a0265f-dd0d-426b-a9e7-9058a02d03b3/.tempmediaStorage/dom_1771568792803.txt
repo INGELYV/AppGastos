@@ -1,0 +1,122 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Omitir el contenido principal
+Omitir el contenido principal
+[0] (54,73)<a href='index.html' />
+	[1] (54,64)<img  />
+[2] (78,155)<a class='list-item__link' href='index.html' id='tools-main-menu' />
+	[3] (23,155)<span class='list-item__icon' role='img' />
+	[4] (72,154)<span >Herramientas />
+[5] (78,212)<a class='list-item__link' href='sitejet/index.html' id='cpanel-sitejet-plugin-main-menu' />
+	[6] (23,213)<span class='list-item__icon' role='img' />
+	[7] (73,212)<span >Sitejet Builder />
+[8] (78,287)<a class='list-item__link' href='socialbee/index.html' id='cpanel-socialbee-plugin-main-menu' />
+	[9] (23,271)<span class='list-item__icon' role='img' />
+	[10] (71,286)<span >Social Media Management />
+[11] (78,396)<a class='list-item__link' href='softaculous/index.live.php?act=wordpress' id='wp_softaculous-main-menu' />
+	[12] (24,363)<span class='list-item__icon' role='img' />
+	[13] (57,396)<span >WordPress Manager by Softaculous />
+[14] (798,43)<div class='header__search-wrapper' id='search-combobox' role='combobox' />
+	[15] (798,43)<input aria-label='Herramientas de búsqueda (/)' class='header__search-input' id='search-input' placeholder='Herramientas de búsqueda (/)' />
+	[16] (768,517)<div class='list-group header__search-list' id='search-results' role='grid' scrollable='true' />
+		Herramientas
+		[17] (763,214)<a class='list-group-item list-group-item-action tool-result__container' href='stats/webalizerftp_landing.html' id='webalizer_ftp-search-menu' role='row' />
+			[18] (723,214)<div class='tool-result__main' id='app-result0x0' role='gridcell'>Vea estadísticas de tráfico FTP del programa estadístico Webalizer. />
+				[19] (723,184)<span >FTP Webalizer />
+				Vea estadísticas de tráfico FTP del programa estadístico Webalizer.
+			Métrica
+		[20] (763,319)<a class='list-group-item list-group-item-action tool-result__container' href='ftp/accounts.html' id='ftp_accounts-search-menu' role='row' />
+			[21] (723,319)<div class='tool-result__main' id='app-result1x0' role='gridcell'>Cree, gestione y elimine cuentas FTP. />
+				[22] (723,304)<span >Cuentas FTP />
+				Cree, gestione y elimine cuentas FTP.
+			Archivos
+		[23] (763,439)<a class='list-group-item list-group-item-action tool-result__container' href='user_manager/index.html' id='user_manager-search-menu' role='row' />
+			[24] (723,439)<div class='tool-result__main' id='app-result2x0' role='gridcell'>Administre aquellos usuarios que pueden acceder a varios sistemas presentes en su cuenta de cPanel. />
+				[25] (723,394)<span >Administrador de usuarios />
+				Administre aquellos usuarios que pueden acceder a varios sistemas presentes en su cuenta de cPanel.
+			Preferencias
+		[26] (763,560)<a class='list-group-item list-group-item-action tool-result__container' href='addoncgi/cpaddons.html' id='site_software-search-menu' role='row' />
+			[27] (723,560)<div class='tool-result__main' id='app-result3x0' role='gridcell'>Actualice, gestione y desinstale cPAddons. />
+				[28] (723,544)<span >Site Software />
+				Actualice, gestione y desinstale cPAddons.
+			Software
+		[29] (763,650)<a class='list-group-item list-group-item-action tool-result__container' href='softaculous/index.live.php' id='softaculous-search-menu' role='row' />
+			[30] (723,650)<div class='tool-result__main' id='app-result4x0' role='gridcell'>Softaculous Apps Installer />
+				[31] (723,635)<span >Softaculous Apps Installer />
+				Softaculous Apps Installer
+			Software
+		[32] (763,740)<a class='list-group-item list-group-item-action tool-result__container' href='softaculous/index.live.php' id='soft_div_icons-search-menu' role='row' />
+			[33] (723,740)<div class='tool-result__main' id='app-result5x0' role='gridcell'>Softaculous Apps Installer />
+				[34] (723,725)<span >Softaculous Apps Installer />
+				Softaculous Apps Installer
+			Softaculous Apps Installer
+		[35] (763,830)<a class='list-group-item list-group-item-action tool-result__container' href='softaculous/index.live.php?act=wordpress' id='wp_softaculous-search-menu' role='row' />
+			[36] (723,830)<div class='tool-result__main' id='app-result6x0' role='gridcell'>WordPress Manager by Softaculous />
+				[37] (723,815)<span >WordPress Manager by Softaculous />
+				WordPress Manager by Softaculous
+			Software
+		[38] (763,920)<a class='list-group-item list-group-item-action tool-result__container' href='email_accounts/index.html' id='email_accounts-search-menu' role='row' />
+			[39] (723,920)<div class='tool-result__main' id='app-result7x0' role='gridcell'>Cree, gestione y elimine cuentas de email. />
+				[40] (723,905)<span >Cuentas de email />
+				Cree, gestione y elimine cuentas de email.
+			Email
+		Dominios
+		Dominios
+[41] (943,43)<a aria-label='Notificaciones' href='notifications/index.html.tt' id='notifications-link' />
+	[42] (943,43)<cp-icon  />
+		[43] (943,43)<cp-dir  />
+			[44] (943,43)<span  />
+				[45] (943,43)<div  />
+					[46] (943,43)<i  />
+[47] (971,43)<button aria-label='Menú de usuario' class='user-menu' id='user-menu-button' title='Menú de usuario' />
+	[48] (971,43)<cp-icon  />
+		[49] (971,43)<cp-dir  />
+			[50] (971,43)<span  />
+				[51] (971,43)<div  />
+					[52] (971,43)<i  />
+Herramientas
+Generación de sitios web
+con IA
+Cuéntenos sus objetivos y deje que la IA se encargue del diseño y el contenido.
+Vamos allá
+Email
+Cuentas de email
+Reenviadores
+Enrutamiento de emails
+Respuestas automáticas
+Dirección predeterminada
+Listas de correo
+Seguimiento de entregas
+Filtros globales de email
+Filtros de emails
+Entrega de emails
+Importador de direcciones
+Filtros de spam
+Cifrado
+Calendars and Contacts Configuration
+Calendars and Contacts Sharing
+Información general
+Usuario actual
+ingelyvc
+Dominio principal
+ingelyv.cl
+Certificado SSL
+An SSL certificate allows visitors to communicate with your website over a secure connection.
+Activo
+View SSL Certificate
+Dirección IP compartida
+107.190.131.66
+Directorio principal
+/home/ingelyvc
+Dirección IP del último inicio de sesión
+181.160.107.168
+User Analytics ID
+Analytics helps us understand how our customers use our products. Go to Account Preferences to update your enrollment.
+f1d94eba-920f-4562-a9e2-215eac3522b5
+User Analytics:
+Activada
+Tema
+
+</current_dom>

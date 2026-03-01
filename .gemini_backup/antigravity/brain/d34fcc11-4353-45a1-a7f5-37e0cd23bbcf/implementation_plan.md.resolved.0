@@ -1,0 +1,26 @@
+# NotebookLM MCP Server Installation Plan
+
+## Proposed Changes
+
+### [NOTEBOOKLM Component]
+
+#### [NEW] [NOTEBOOKLM Repository](file:///d:/Mi%20unidad/1.%20INGELYV%20SPA/1.4%20AUT%20INGELYV/PROYECTOS%20ANTIGRAVITY/NOTEBOOKLM)
+Clone the official NotebookLM MCP repository and set up the directory structure.
+
+#### [NEW] [.venv](file:///d:/Mi%20unidad/1.%20INGELYV%20SPA/1.4%20AUT%20INGELYV/PROYECTOS%20ANTIGRAVITY/NOTEBOOKLM/.venv)
+Create a Python virtual environment to isolate dependencies.
+
+#### [NEW] [mcp_wrapper.py](file:///d:/Mi%20unidad/1.%20INGELYV%20SPA/1.4%20AUT%20INGELYV/PROYECTOS%20ANTIGRAVITY/NOTEBOOKLM/mcp_wrapper.py)
+Create a wrapper script to capture stderr and prevent it from breaking the JSON-RPC communication.
+
+### [System Configuration]
+
+#### [MODIFY] [mcp_config.json](file:///c:/Users/INGELYV%20SPA/.gemini/antigravity/mcp_config.json)
+Add the NotebookLM server configuration pointing to the absolute paths of the venv python and the wrapper script.
+
+## Verification Plan
+
+### Manual Verification
+- **Login**: Manually verify and complete the Google login when prompted.
+- **Server Status**: Refresh the MCP servers in Antigravity and verify the connection status.
+- **Tools Check**: Test the `list_notebooks` tool to ensure end-to-end connectivity.

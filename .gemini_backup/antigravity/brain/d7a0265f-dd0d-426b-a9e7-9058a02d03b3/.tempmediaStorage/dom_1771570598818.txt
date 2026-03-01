@@ -1,0 +1,29 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (68,69)<a class='flex items-center gap-4 text-primary group cursor-pointer no-underline' href='index.html' />
+	[1] (68,69)<img  />
+[2] (394,69)<a class='nav-link text-sm font-medium text-gray-600 hover:text-primary transition-colors nav-link-active' href='index.html'>Inicio />
+[3] (446,69)<a class='nav-link text-sm font-medium text-gray-600 hover:text-primary transition-colors' href='servicios.html'>Servicios />
+[4] (507,69)<a class='nav-link text-sm font-medium text-gray-600 hover:text-primary transition-colors' href='nosotros.html'>Nosotros />
+[5] (568,69)<a class='nav-link text-sm font-medium text-gray-600 hover:text-primary transition-colors' href='contacto.html'>Contacto />
+[6] (918,69)<a class='hidden md:flex h-10 px-6 items-center justify-center bg-primary text-white text-sm font-bold uppercase tracking-wider hover:bg-primary-light transition-colors rounded-sm shadow-md no-underline' href='https://wa.me/56948004882?text=Hola%20INGELYV%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n'>Cotizar />
+domain_add
+Impulso Empresarial
+Formalización y
+                        gestión estratégica para expertos técnicos. Elevamos tu estándar operativo.
+[7] (224,797)<a class='h-12 px-8 bg-accent-orange hover:bg-accent-orange-hover text-white text-sm font-bold uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-lg rounded-sm flex items-center gap-2 no-underline' href='https://wa.me/56948004882?text=Hola%20INGELYV%2C%20necesito%20asesor%C3%ADa%20empresarial' />
+	[8] (215,797)<span >Asesorate
+                            con un experto />
+	[9] (294,797)<span >arrow_forward />
+precision_manufacturing
+Ingeniería y Proyectos
+Gestión integral
+                        de licitaciones y ejecución de obras industriales de alto impacto.
+[10] (725,776)<a class='h-12 px-8 bg-transparent border-2 border-white hover:bg-white hover:text-primary text-white text-sm font-bold uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-lg rounded-sm flex items-center gap-2 no-underline' href='https://wa.me/56948004882?text=Hola%20INGELYV%2C%20me%20gustar%C3%ADa%20iniciar%20un%20proyecto%20con%20ustedes' />
+	[11] (717,776)<span >Inicia
+                            tu Proyecto />
+	[12] (775,776)<span >construction />
+
+</current_dom>

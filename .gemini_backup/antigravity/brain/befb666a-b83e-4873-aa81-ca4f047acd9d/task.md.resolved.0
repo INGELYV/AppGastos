@@ -1,0 +1,14 @@
+# NotebookLM MCP Server: Install, Patch & Verify
+
+## 1. Installation & Authentication
+- [ ] Install `notebooklm-mcp` via pip
+- [ ] Run `notebooklm-mcp-auth` and complete browser login
+
+## 2. Apply Critical Hotfix to `api_client.py`
+- [ ] Locate `api_client.py` in `site-packages`
+- [ ] Patch RPC call structure: triple bracket `[[[rpc_id, params_json, None, "generic"]]]`
+- [ ] Patch build label regex: `cfb2h` key in `_refresh_auth_tokens`
+
+## 3. Register & Verify
+- [ ] Register MCP server in Antigravity [mcp_config.json](file:///C:/Users/INGELYV%20SPA/.gemini/antigravity/mcp_config.json)
+- [ ] Test `notebook_list` tool to confirm no 400/RPC Error 16

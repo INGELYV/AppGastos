@@ -1,0 +1,81 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Omitir el contenido principal
+Omitir el contenido principal
+[0] (54,73)<a href='../index.html' />
+	[1] (54,64)<img  />
+[2] (78,155)<a class='list-item__link' href='../index.html' id='tools-main-menu' />
+	[3] (23,155)<span class='list-item__icon' role='img' />
+	[4] (72,154)<span >Herramientas />
+[5] (78,212)<a class='list-item__link' href='../sitejet/index.html' id='cpanel-sitejet-plugin-main-menu' />
+	[6] (23,213)<span class='list-item__icon' role='img' />
+	[7] (73,212)<span >Sitejet Builder />
+[8] (78,287)<a class='list-item__link' href='../socialbee/index.html' id='cpanel-socialbee-plugin-main-menu' />
+	[9] (23,271)<span class='list-item__icon' role='img' />
+	[10] (71,286)<span >Social Media Management />
+[11] (78,396)<a class='list-item__link' href='../softaculous/index.live.php?act=wordpress' id='wp_softaculous-main-menu' />
+	[12] (24,363)<span class='list-item__icon' role='img' />
+	[13] (57,396)<span >WordPress Manager by Softaculous />
+[14] (798,43)<div class='header__search-wrapper empty' id='search-combobox' role='combobox' />
+	[15] (798,43)<input aria-label='Herramientas de búsqueda (/)' class='header__search-input' id='search-input' placeholder='Herramientas de búsqueda (/)' />
+[16] (943,43)<a aria-label='Notificaciones' href='../notifications/index.html.tt' id='notifications-link' />
+	[17] (943,43)<cp-icon  />
+		[18] (943,43)<cp-dir  />
+			[19] (943,43)<span  />
+				[20] (943,43)<div  />
+					[21] (943,43)<i  />
+[22] (971,43)<button aria-label='Menú de usuario' class='user-menu' id='user-menu-button' title='Menú de usuario' />
+	[23] (971,43)<cp-icon  />
+		[24] (971,43)<cp-dir  />
+			[25] (971,43)<span  />
+				[26] (971,43)<div  />
+					[27] (971,43)<i  />
+Editor de zonas
+[28] (191,194)<a href='javascript:void(0)' />
+	[29] (191,194)<span >Dominios />
+Administrar zona
+El DNS convierte los nombres de dominio en direcciones IP que pueden ser leídas por los ordenadores. Use esta prestación para gestionar zonas DNS. Si desea más información al respecto, consulte la
+[30] (257,285)<a href='//go.cpanel.net/zoneeditor' id='lnkZoneEditorDocumentation'>documentación 0 />
+.
+Registros de zona para “ingelyv.cl”
+Configured nameservers for this zone:
+[31] (306,462)<input aria-label='Buscar' class='form-control ng-pristine ng-untouched ng-valid' id='filterList_input' placeholder='Filtrar por nombre' title='Buscar' />
+[32] (451,462)<button aria-label='Buscar' class='btn btn-default' id='filterList_submit_btn' />
+	[33] (451,462)<span  />
+Filtro:
+[34] (223,511)<a href='javascript:void(0)' id='show_all_records_link' />
+	[35] (223,511)<span >Todo />
+<<
+<
+>
+>>
+Displaying 0 to 0 out of 0 items
+Acciones
+Haga clic para ver más opciones.
+Guardar todos los registros
+Añadir registro
+Haga clic para ver más opciones.
+[36] (195,635)<a class='sort-link' href='javascript:void(0)' id='sortByName' />
+	[37] (195,635)<span  />
+		[38] (195,635)<span >Nombre />
+[39] (412,635)<a class='sort-link' href='javascript:void(0)' id='sortByTTL' />
+	[40] (412,635)<span  />
+		[41] (412,635)<span >TTL />
+[42] (499,635)<a class='sort-link' href='javascript:void(0)' id='sortByType' />
+	[43] (499,635)<span  />
+		[44] (499,635)<span >Tipo />
+Registro
+Acciones
+Cargando …
+[45] (210,952)<a href='https://www.cpanel.net' title='cPanel' />
+	[46] (210,942)<img  />
+132.0.24
+[47] (564,936)<a class='footer-links__item' href='../index.html' id='lnkFooterHome'>Inicio />
+[48] (630,936)<a class='footer-links__item' href='../trademarks.html' id='lnkFooterTrademark'>Marcas registradas />
+[49] (739,936)<a class='footer-links__item' href='https://go.cpanel.net/privacy' id='lnkFooterPrivacy'>Directiva de privacidad />
+[50] (841,936)<a class='footer-links__item' href='https://go.cpanel.net/cpaneldocsHome' id='lnkFooterDocs'>Documentación />
+[51] (934,936)<a class='footer-links__item' href='https://surveys.webpros.com/to/efKeF6N7?utm_source=cpanel-feedback&cpanel_productversion=11.132.0.24&companyid=240&cpanel_appkey=zone_editor' id='lnkFooterFeedback'>Enviar comentarios />
+
+</current_dom>

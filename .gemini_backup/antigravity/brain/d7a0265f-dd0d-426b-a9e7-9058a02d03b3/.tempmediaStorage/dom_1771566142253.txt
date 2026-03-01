@@ -1,0 +1,41 @@
+[0] (178,40)<a href='/clientes/cliente/' />
+	[1] (178,42)<img  />
+[2] (151,130)<a class='nav-link' href='/clientes/cliente/'>Inicio />
+[3] (198,130)<a class='nav-link' href='/clientes/cliente/services/index/'>Servicios />
+[4] (254,130)<a class='nav-link' href='/clientes/plugin/domains/client_main/index/'>Dominios />
+[5] (304,130)<a class='nav-link dropdown-toggle' href='/clientes/order/'>Pedir />
+[6] (352,130)<a class='nav-link dropdown-toggle' href='/clientes/plugin/support_manager/client_main/'>Ayuda />
+[7] (826,130)<a class='nav-link dropdown-toggle' href='#'>INGELYV SpA />
+Mi cuenta
+[8] (224,321)<a class='list-group-item list-group-item-action ajax active' href='/clientes/cliente/services/manage/6907/'>Información />
+	[9] (157,320)<i  />
+[10] (224,386)<a class='list-group-item list-group-item-action ajax' href='/clientes/cliente/services/manage/6907/tabClientActions/'>Acciones />
+	[11] (157,385)<i  />
+[12] (224,451)<a class='list-group-item list-group-item-action ajax' href='/clientes/cliente/services/manage/6907/tabClientLogin/'>Inicie sesión en cPanel />
+	[13] (157,450)<i  />
+[14] (224,517)<a class='list-group-item list-group-item-action ajax' href='/clientes/cliente/services/manage/6907/tabClientStats/'>Estadísticas />
+	[15] (157,515)<i  />
+[16] (224,582)<a class='list-group-item list-group-item-action' href='/clientes/cliente/'>Volver al Inicio />
+	[17] (157,580)<i  />
+Gestionar Hosting Básico 50GB - ingelyv.cl
+[18] (344,407)<label >Plan />
+Hosting Básico 50GB
+[19] (351,504)<label >Etiqueta />
+ingelyv.cl
+[20] (370,602)<label >Fecha de creación />
+19  ene , 2025
+[21] (373,700)<label >Ciclo de facturación />
+1 Mes
+[22] (611,407)<label >Estado />
+Activo
+[23] (637,513)<label >Fecha de renovación />
+19  feb , 2026
+[24] (630,611)<label >Siguiente factura />
+09  mar , 2026
+[25] (633,708)<label >Importe recurrente />
+$2,400.00
+Acciones
+[26] (413,900)<a class='btn btn-med btn-block btn-light renew_service' href='#'>Renovar ahora />
+	[27] (379,899)<i  />
+[28] (592,900)<a class='btn btn-med btn-block btn-danger cancel_service' href='#'>Cancelar servicio />
+	[29] (552,899)<i  />

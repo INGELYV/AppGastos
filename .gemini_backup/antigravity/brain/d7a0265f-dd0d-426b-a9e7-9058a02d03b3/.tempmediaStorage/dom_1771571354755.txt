@@ -1,0 +1,115 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (54,73)<a href='../index.html' />
+	[1] (54,64)<img  />
+[2] (78,155)<a class='list-item__link' href='../index.html' id='tools-main-menu' />
+	[3] (23,155)<span class='list-item__icon' role='img' />
+	[4] (72,154)<span >Herramientas />
+[5] (78,212)<a class='list-item__link' href='../sitejet/index.html' id='cpanel-sitejet-plugin-main-menu' />
+	[6] (23,213)<span class='list-item__icon' role='img' />
+	[7] (73,212)<span >Sitejet Builder />
+[8] (78,287)<a class='list-item__link' href='../socialbee/index.html' id='cpanel-socialbee-plugin-main-menu' />
+	[9] (23,271)<span class='list-item__icon' role='img' />
+	[10] (71,286)<span >Social Media Management />
+[11] (78,396)<a class='list-item__link' href='../softaculous/index.live.php?act=wordpress' id='wp_softaculous-main-menu' />
+	[12] (24,363)<span class='list-item__icon' role='img' />
+	[13] (57,396)<span >WordPress Manager by Softaculous />
+[14] (798,43)<div class='header__search-wrapper empty' id='search-combobox' role='combobox' />
+	[15] (798,43)<input aria-label='Herramientas de búsqueda (/)' class='header__search-input' id='search-input' placeholder='Herramientas de búsqueda (/)' />
+[16] (943,43)<a aria-label='Notificaciones' href='../notifications/index.html.tt' id='notifications-link' />
+	[17] (943,43)<cp-icon  />
+		[18] (943,43)<cp-dir  />
+			[19] (943,43)<span  />
+				[20] (943,43)<div  />
+					[21] (943,43)<i  />
+[22] (971,43)<button aria-label='Menú de usuario' class='user-menu' id='user-menu-button' title='Menú de usuario' />
+	[23] (971,43)<cp-icon  />
+		[24] (971,43)<cp-dir  />
+			[25] (971,43)<span  />
+				[26] (971,43)<div  />
+					[27] (971,43)<i  />
+Destino:
+ingelyv.cl
+mail.ingelyv.cl.
+14400
+CNAME
+ingelyv.cl
+Editar
+Eliminar
+ftp.ingelyv.cl.
+14400
+A
+107.190.131.66
+[28] (836,134)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_ftp_ingelyv_cl__2'>Editar />
+	[29] (825,134)<span  />
+[30] (895,134)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_ftp_ingelyv_cl__2'>Eliminar />
+	[31] (879,134)<span  />
+whm.ingelyv.cl.
+14400
+A
+107.190.131.66
+[32] (836,206)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_whm_ingelyv_cl__3'>Editar />
+	[33] (825,207)<span  />
+[34] (895,206)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_whm_ingelyv_cl__3'>Eliminar />
+	[35] (879,207)<span  />
+cpcalendars.ingelyv.cl.
+14400
+A
+107.190.131.66
+[36] (836,279)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_cpcalendars_ingelyv_cl__4'>Editar />
+	[37] (825,279)<span  />
+[38] (895,279)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_cpcalendars_ingelyv_cl__4'>Eliminar />
+	[39] (879,279)<span  />
+webdisk.ingelyv.cl.
+14400
+A
+107.190.131.66
+[40] (836,351)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_webdisk_ingelyv_cl__5'>Editar />
+	[41] (825,352)<span  />
+[42] (895,351)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_webdisk_ingelyv_cl__5'>Eliminar />
+	[43] (879,352)<span  />
+cpanel.ingelyv.cl.
+14400
+A
+107.190.131.66
+[44] (836,424)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_cpanel_ingelyv_cl__6'>Editar />
+	[45] (825,424)<span  />
+[46] (895,424)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_cpanel_ingelyv_cl__6'>Eliminar />
+	[47] (879,424)<span  />
+webmail.ingelyv.cl.
+14400
+A
+107.190.131.66
+[48] (836,496)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_webmail_ingelyv_cl__7'>Editar />
+	[49] (825,497)<span  />
+[50] (895,496)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_webmail_ingelyv_cl__7'>Eliminar />
+	[51] (879,497)<span  />
+cpcontacts.ingelyv.cl.
+14400
+A
+107.190.131.66
+[52] (836,569)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_cpcontacts_ingelyv_cl__8'>Editar />
+	[53] (825,569)<span  />
+[54] (895,569)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_cpcontacts_ingelyv_cl__8'>Eliminar />
+	[55] (879,569)<span  />
+default._domainkey.ingelyv.cl.
+14400
+TXT
+v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvwcMJSg/LkIDd6PBn3rs967ywXfcnvEwBmjXclO4YC0KmWwoyh7mKaMvJMin2Lwe7FTBnDFyPFCcKU7Yrn6sikI3x+Dzpk+O2jHCeC9B/U/px1LozJpjZ3Qem76zDLvFDdfvEEoIWav69v9an7VWZIty5AWvXQr4Oho20ryqldSwhDtaQaQwfeKCDbgmEQrm2
+doSulOc188MFTLDER+48v3GkW0awDQH02L+PllJhcybm/PPhxfpipt4fHjM8JlmpufrTkARW2OiNMXJblTSoXpaRkxljqOnTXqKL5clbTgrOPvgsfIkag3EJ6zqji+CRTTmrS8Km5LwTsufs6ZwOwIDAQAB;
+[56] (836,776)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_TXT_default__domainkey_ingelyv_cl__9'>Editar />
+	[57] (825,777)<span  />
+[58] (895,776)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_TXT_default__domainkey_ingelyv_cl__9'>Eliminar />
+	[59] (879,777)<span  />
+_cpanel-dcv-test-record.ingelyv.cl.
+14400
+TXT
+_cpanel-dcv-test-record=lEKjEknEUVhXuJAWR2k9wTKhFnyDTFQAG71VCaAtBe9miYZdJ2z_714xzeGMFmNg
+[60] (836,988)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_TXT_cpanel-dcv-test-record_ingelyv_cl__10'>Editar />
+	[61] (825,988)<span  />
+[62] (895,988)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_TXT_cpanel-dcv-test-record_ingelyv_cl__10'>Eliminar />
+	[63] (879,988)<span  />
+
+</current_dom>

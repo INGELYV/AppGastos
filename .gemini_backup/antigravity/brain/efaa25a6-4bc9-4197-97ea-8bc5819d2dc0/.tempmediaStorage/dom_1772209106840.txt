@@ -1,0 +1,42 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (614,14)<fieldset role='radiogroup' />
+	All repositories
+	This applies to all current and  future repositories you own. Also includes public repositories (read-only).
+	[1] (293,114)<input class='js-select-repositories-radio js-installation-repositories-radio FormControl-radio' id='install_target_selected' />
+	[2] (624,115)<label class='FormControl-label'>Only select repositories />
+	Select at least one repository. Max 50 repositories.  Also includes public repositories (read-only).
+[3] (384,221)<button class='Button--secondary Button--medium Button' id='repository-menu-list-button' />
+	[4] (377,221)<span  />
+		[5] (388,221)<span >Select repositories />
+Permissions
+Choose the minimal permissions necessary for your needs.
+[6] (678,446)<a class='Link--inTextBlock' href='https://docs.github.com/rest/overview/permissions-required-for-fine-grained-personal-access-tokens'>Learn more about permissions. />
+Permissions
+[7] (350,548)<button class='prc-Button-ButtonBase-9n-Xk PermissionSelectorTab-module__container__chAip PermissionSelectorTab-module__selected__ByWvq' />
+	[8] (350,548)<span  />
+		[9] (338,548)<span  />
+			[10] (338,548)<div >Repositories />
+		0
+		(
+		0
+		)
+[11] (450,548)<button class='prc-Button-ButtonBase-9n-Xk PermissionSelectorTab-module__container__chAip' />
+	[12] (450,548)<span  />
+		[13] (438,548)<span  />
+			[14] (438,548)<div >Account />
+		0
+		(
+		0
+		)
+[15] (868,548)<button class='prc-Button-ButtonBase-9n-Xk' id='_R_3cnb_' />
+	[16] (868,548)<span  />
+		[17] (868,548)<span  />
+			[18] (878,547)<span >Add permissions />
+Permission Blank Slate
+No repository permissions added yet
+Repository permissions permit access to repositories and related resources.
+
+</current_dom>

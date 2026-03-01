@@ -1,0 +1,67 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (97,56)<span class='link-module__Q1NRQq__link flex-1 flex flex-row items-center gap-2 pl-2.5 md:pr-1 py-2 min-w-0 group/owner-breadcrumb' role='link' />
+	[1] (24,56)<span class='avatar-module__rHmbGW__avatar !border-0 after:!border-0' role='img' />
+	[2] (111,56)<span  />
+		[3] (87,56)<span >ingelyv's projects />
+		[4] (162,56)<span  />
+			[5] (162,56)<span >Hobby />
+[6] (199,56)<button class='relative group/scope-button flex-none flex flex-row items-center py-2 h-[inherit] text-left [font:inherit] [-webkit-tap-highlight-color:transparent] bg-transparent text-inherit rounded-[inherit] hover:bg-gray-100 focus-visible:bg-gray-100 cursor-pointer min-w-0 z-10 px-0 gap-0 before:absolute before:-inset-2 before:content-[""] font-medium' />
+[7] (109,147)<button class='relative z-[calc(var(--header-zindex)_+_1)] cursor-pointer overflow-visible border-0 bg-transparent p-0 [webkit-tap-highlight-color:transparent] focus-visible:outline-focus focus-visible:outline-2 focus-visible:outline-offset-[3px] rounded-full md:rounded h-9 w-full md:cursor-text pointer-events-auto' />
+	[8] (109,147)<span  />
+		[9] (22,147)<span  />
+		[10] (109,147)<span >Find… />
+		[11] (196,147)<span  />
+			[12] (196,147)<kbd  />
+				[13] (196,147)<span >F />
+[14] (109,540)<nav class='overflow-x-clip overflow-y-auto pt-2 pb-10 md:py-2 md:h-full overscroll-none max-md:h-[628px] max-md:max-h-[calc(100svh_-_108px)] max-md:shadow-modal max-md:rounded-[16px] max-md:bg-background-100 max-md:dark:bg-gray-100 sidebar-module__J4DTiG__hideScrollbar' scrollable='true' />
+	[15] (109,235)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:projects' />
+		[16] (24,235)<div  />
+		[17] (125,235)<span  />
+			[18] (61,235)<span >Projects />
+	[19] (109,309)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:deployments' />
+		[20] (24,309)<div  />
+		[21] (125,309)<span  />
+			[22] (75,309)<span >Deployments />
+	[23] (109,382)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:logs' />
+		[24] (24,382)<div  />
+		[25] (125,382)<span  />
+			[26] (52,382)<span >Logs />
+	[27] (109,456)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:analytics' />
+		[28] (24,456)<div  />
+		[29] (125,456)<span  />
+			[30] (64,456)<span >Analytics />
+	[31] (109,530)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:speed-insights' />
+		[32] (24,530)<div  />
+		[33] (125,530)<span  />
+			[34] (79,530)<span >Speed Insights />
+	[35] (109,603)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:observability' />
+		[36] (24,603)<div  />
+		[37] (112,603)<span  />
+			[38] (75,603)<span >Observability />
+		[39] (196,603)<span  />
+	[40] (109,677)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:firewall' />
+		[41] (24,677)<div  />
+		[42] (125,677)<span  />
+			[43] (60,677)<span >Firewall />
+	[44] (109,771)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:domains' />
+		[45] (24,771)<div  />
+		[46] (125,771)<span  />
+			[47] (63,771)<span >Domains />
+	[48] (109,844)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='#intent:sidebar:integrations' />
+		[49] (24,844)<div  />
+		[50] (125,844)<span  />
+			[51] (71,844)<span >Integrations />
+	Storage
+	Flags
+[52] (95,949)<button class='group/row relative flex w-full items-center gap-2 h-9 min-w-0 bg-transparent cursor-pointer rounded-md transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-focus focus-visible:-outline-offset-2 pl-2.5 pr-2 after:absolute after:inset-0 after:right-2 after:-bottom-2'>ingelyv />
+	ingelyv
+[53] (219,501)<button aria-label='Toggle sidebar' class='absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 size-6 rounded-full bg-background-100 border border-gray-400 grid place-content-center opacity-0 group-hover:opacity-100 cursor-pointer hover:bg-gray-100 hover:border-gray-500 before:absolute before:-inset-x-2 before:-inset-y-6 before:content-[''] [html.sidebar-collapsed_&]:hidden [html.sidebar-gesture-active_&]:!opacity-0 [html.sidebar-gesture-active_&]:pointer-events-none' />
+Overview
+[54] (956,55)<button aria-label='Open page actions menu' class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset geist-new-themed geist-new-tertiary geist-new-tertiary-fill button-module__QyrFCa__tertiary button-module__QyrFCa__shape button-module__QyrFCa__invert' />
+	[55] (956,55)<span  />
+Production Deployment
+
+</current_dom>

@@ -1,0 +1,13 @@
+[0] (30,34)<a href='../index.html' id='lnkHeaderHome' />
+	[1] (28,37)<img  />
+Carga de archivos
+Seleccione el archivo que desea cargar a “/home/ingelyvc/public_html”.
+Tamaño máximo de archivo para la carga:
+49,98 GB
+[2] (209,292)<label >Sobrescribir archivos existentes />
+	[3] (133,295)<input id='overwrite_checkbox' />
+Suelte archivos aquí para iniciar la carga
+or
+[4] (500,504)<button class='btn btn-primary' id='uploader_button'>Seleccionar archivo />
+[5] (500,751)<a href='./index.html?dir=%2fhome%2fingelyvc%2fpublic_html' id='lnkReturn'>Volver a “/home/ingelyvc/public_html” />
+	[6] (419,751)<span  />

@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary": "Plan to install notebooklm-mcp, patch api_client.py for triple-bracket RPC format and cfb2h build label, register in mcp_config.json, and verify with notebook_list.",
+  "updatedAt": "2026-02-24T21:23:49.467411500Z"
+}

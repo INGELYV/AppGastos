@@ -1,0 +1,28 @@
+[0] (111,501)<aside class='app-sidebar ' scrollable='true' />
+	Control Horario
+	P
+	PABLO MARMOL
+	Empleado
+	[1] (108,425)<a class='nav-item nav-item--active' href='/' />
+		[2] (89,425)<span >Dashboard />
+	[3] (108,541)<a class='nav-item ' href='/history' />
+		[4] (81,541)<span >Historial />
+	[5] (108,657)<a class='nav-item ' href='/reports' />
+		[6] (84,657)<span >Reportes />
+	[7] (108,774)<a class='nav-item ' href='/profile' />
+		[8] (73,774)<span >Perfil />
+	[9] (108,944)<button class='nav-item nav-item--logout' />
+		[10] (97,944)<span >Cerrar Sesión />
+Buenas noches
+,
+PABLO
+viernes, 27 de febrero
+Trabajando
+00:00:03
+Trabajado
+[11] (722,754)<button aria-label='Finalizar jornada' class='btn-clock btn-clock--out' />
+	[12] (742,754)<span >Salir />
+Tomar pausa:
+Comida
+[13] (722,996)<button class='btn-pause' />
+	[14] (731,996)<span >Descanso />

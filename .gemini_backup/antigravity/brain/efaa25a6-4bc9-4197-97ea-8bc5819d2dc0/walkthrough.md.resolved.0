@@ -1,0 +1,72 @@
+# Control Horario — Walkthrough
+
+## Resumen
+
+La aplicación **Control Horario** fue creada exitosamente en `C:\Proyectos\AppControlHorario` (ruta local fuera de Google Drive) para resolver los problemas de sincronización con `node_modules`.
+
+## Verificación
+
+| Check | Resultado |
+|-------|-----------|
+| `npm install` | ✅ 235 paquetes, 0 vulnerabilidades |
+| `tsc --noEmit` | ✅ 0 errores |
+| `vite build` | ✅ 2585 módulos, 11.11s |
+| Dev server | ✅ `http://localhost:5173` |
+| Login UI | ✅ Tema oscuro + accents dorados |
+
+## Screenshot — Login Page
+
+![Login Page](login_page_final_1772138085508.png)
+
+## Archivos Creados (20+)
+
+### Configuración
+- `package.json` — 9 dependencias de producción
+- `vite.config.ts` — @ path alias
+- `tsconfig.app.json` — paths + strict mode
+- `index.html` — SEO + meta tags
+- `.env` — placeholders Supabase
+
+### Lib & Types
+- `src/types/index.ts` — Profile, TimeEntry, Pause, Stats, Database
+- `src/lib/supabase.ts` — Supabase client wrapper
+- `src/lib/utils.ts` — cn(), formatTime, formatDate, downloadCsv
+- `src/lib/calculations.ts` — Business logic, stats, CSV generation
+
+### Contexts
+- `src/contexts/AuthContext.tsx` — signUp, signIn, signOut, resetPassword
+- `src/contexts/TimeTrackingContext.tsx` — clockIn/out, pause start/end
+
+### Components
+- `src/components/auth/LoginForm.tsx`
+- `src/components/auth/RegisterForm.tsx`
+- `src/components/auth/ForgotPasswordForm.tsx`
+- `src/components/auth/ProtectedRoute.tsx`
+- `src/components/time-tracking/TimeClockControls.tsx`
+- `src/components/time-tracking/CurrentStatus.tsx`
+- `src/components/time-tracking/PauseControls.tsx`
+- `src/components/layout/Layout.tsx`
+- `src/components/dashboard/StatsCard.tsx`
+- `src/components/dashboard/WeeklyChart.tsx`
+
+### Pages
+- `src/pages/Dashboard.tsx` — Timer + Stats + Chart
+- `src/pages/History.tsx` — Filtros + Expandable cards
+- `src/pages/Reports.tsx` — Semanal/Mensual + CSV export
+- `src/pages/Profile.tsx` — Editar perfil + Cambiar contraseña
+- `src/pages/Login.tsx`, `Register.tsx`, `ForgotPassword.tsx`
+
+### App Entry
+- `src/App.tsx` — Router con rutas protegidas y guest
+- `src/main.tsx` — Entry point
+- `src/index.css` — ~700 líneas de design system completo
+
+## Próximos Pasos
+
+1. **Configurar Supabase**: Crear proyecto en [supabase.com](https://supabase.com), ejecutar el SQL del schema, y actualizar `.env` con las credenciales reales
+2. **Probar flujo completo**: Login → Dashboard → Clock In/Out → History → Reports
+3. **Opcional**: Mover el código a un repositorio Git
+
+## Demo en vivo
+
+El servidor está corriendo en **http://localhost:5173** — puedes abrirlo en tu navegador.

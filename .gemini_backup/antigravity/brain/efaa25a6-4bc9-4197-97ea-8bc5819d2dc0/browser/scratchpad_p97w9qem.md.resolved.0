@@ -1,0 +1,12 @@
+# Plan: Deploy AppControlHorario to Vercel
+
+## Checklist
+- [ ] Navigate to Vercel login and sign in with GitHub
+- [ ] Import "AppControlHorario" repository
+- [ ] Configure environment variables (VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY)
+- [ ] Deploy the project
+- [ ] Verify deployment and capture screenshot
+- [ ] Report the deployed URL
+
+## Progress
+- Initialized plan.

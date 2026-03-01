@@ -1,0 +1,113 @@
+[0] (945,46)<a aria-label='Aplicaciones de Google' class='gb_B' href='https://www.google.cl/intl/es/about/products' role='button' />
+[1] (977,46)<a aria-label='Cuenta de Google: INGELYV  
+(ingelyv@gmail.com)' class='gb_B gb_0a gb_1' href='https://accounts.google.com/SignOutOptions?hl=es&continue=https://notebooklm.google.com/&ec=GBRAmgU' role='button' />
+[2] (75,46)<a aria-label='Página principal de NotebookLM' class='logo-link' href='/' />
+	[3] (75,46)<labs-tailwind-logo  />
+		[4] (75,46)<img  />
+[5] (847,46)<button aria-label='Configuración' class='mdc-button mat-mdc-button-base mat-mdc-menu-trigger extendable-button mat-tonal-button extendable-button-extended mat-unthemed'>settings />
+	settings
+	Configuración
+PRO
+[6] (500,546)<div class='welcome-page-container' scrollable='true' />
+	[7] (123,151)<button class='mat-button-toggle-button mat-focus-indicator' id='mat-button-toggle-0-button' role='radio' />
+		[8] (123,151)<span  />
+	[9] (188,151)<button class='mat-button-toggle-button mat-focus-indicator' id='mat-button-toggle-1-button' role='radio' />
+		[10] (188,151)<span  />
+	[11] (287,151)<button class='mat-button-toggle-button mat-focus-indicator' id='mat-button-toggle-2-button' role='radio' />
+		[12] (287,151)<span  />
+			[13] (287,151)<div  />
+	[14] (627,145)<button aria-label='Vista de cuadrícula' class='mat-button-toggle-button mat-focus-indicator' id='mat-button-toggle-3-button' role='radio' />
+		[15] (616,145)<div  />
+			[16] (616,146)<mat-pseudo-checkbox  />
+		[17] (637,145)<span  />
+			[18] (637,147)<mat-icon class='mat-icon notranslate google-symbols mat-icon-no-color' role='img'>grid_view />
+	[19] (669,145)<button aria-label='Vista de lista' class='mat-button-toggle-button mat-focus-indicator' id='mat-button-toggle-4-button' role='radio' />
+		[20] (669,145)<span  />
+			[21] (669,147)<mat-icon class='mat-icon notranslate google-symbols mat-icon-no-color' role='img'>view_headline />
+	[22] (741,145)<button aria-label='Seleccionar el tipo de filtro del proyecto' class='mdc-button mat-mdc-button-base mat-mdc-menu-trigger project-filter-button mat-mdc-button mat-unthemed' />
+		Más recientes
+		arrow_drop_down
+	[23] (845,144)<button aria-label='Crear cuaderno nuevo' class='mdc-button mat-mdc-button-base create-new-button mdc-button--unelevated mat-mdc-unelevated-button mat-unthemed'>add />
+		add
+		Crear nuevo
+	Cuadernos destacados
+	[24] (195,463)<mat-card class='mat-mdc-card mdc-card mat-ripple project-button-card featured-project-card' role='group' />
+		[25] (267,569)<div  />
+			[26] (267,566)<mat-icon aria-label='Este proyecto es público y cualquier persona que tenga el vínculo puede verlo' class='mat-icon notranslate mat-mdc-tooltip-trigger google-symbols mat-icon-no-color' id='project-a09e40ad-d41f-43af-a3ca-5fc82bd459e5-sharing-status' role='img'>public />
+		[27] (195,516)<div  />
+			[28] (195,430)<div  />
+				[29] (125,430)<img  />
+				[30] (176,430)<div >Google Research />
+			[31] (195,497)<div  />
+				[32] (195,497)<span >¿Cómo pueden los científicos saber qué hay en tu genoma? />
+			[33] (195,584)<div  />
+				[34] (138,572)<span >Jul 9, 2025 />
+				[35] (164,572)<span >· />
+				[36] (190,572)<span >36 fuentes />
+	[37] (396,463)<mat-card class='mat-mdc-card mdc-card mat-ripple project-button-card featured-project-card' role='group' />
+		[38] (467,569)<div  />
+			[39] (467,566)<mat-icon aria-label='Este proyecto es público y cualquier persona que tenga el vínculo puede verlo' class='mat-icon notranslate mat-mdc-tooltip-trigger google-symbols mat-icon-no-color' id='project-84216491-a0ec-40d8-94b9-559f8b9cacf6-sharing-status' role='img'>public />
+		[40] (396,516)<div  />
+			[41] (396,430)<div  />
+				[42] (326,430)<img  />
+				[43] (371,430)<div >The Economist />
+			[44] (396,497)<div  />
+				[45] (396,497)<span >The World Ahead 2026 />
+			[46] (396,584)<div  />
+				[47] (343,572)<span >Dec 18, 2025 />
+				[48] (373,572)<span >· />
+				[49] (399,572)<span >70 fuentes />
+	[50] (596,463)<mat-card class='mat-mdc-card mdc-card mat-ripple project-button-card featured-project-card' role='group' />
+		[51] (668,569)<div  />
+			[52] (668,566)<mat-icon aria-label='Este proyecto es público y cualquier persona que tenga el vínculo puede verlo' class='mat-icon notranslate mat-mdc-tooltip-trigger google-symbols mat-icon-no-color' id='project-f7607d7a-584c-4f35-96fc-f6815c573a6c-sharing-status' role='img'>public />
+		[53] (596,516)<div  />
+			[54] (596,430)<div  />
+				[55] (527,430)<img  />
+				[56] (568,430)<div >NotebookLM />
+			[57] (596,497)<div  />
+				[58] (596,497)<span >Introducción a NotebookLM />
+			[59] (596,584)<div  />
+				[60] (541,572)<span >Dec 5, 2023 />
+				[61] (570,572)<span >· />
+				[62] (595,572)<span >27 fuentes />
+	[63] (797,463)<mat-card class='mat-mdc-card mdc-card mat-ripple project-button-card featured-project-card' role='group' />
+		[64] (869,569)<div  />
+			[65] (869,566)<mat-icon aria-label='Este proyecto es público y cualquier persona que tenga el vínculo puede verlo' class='mat-icon notranslate mat-mdc-tooltip-trigger google-symbols mat-icon-no-color' id='project-750a23df-fd98-4954-b9c4-71f16c3ee937-sharing-status' role='img'>public />
+		[66] (797,516)<div  />
+			[67] (797,430)<div  />
+				[68] (727,430)<img  />
+				[69] (767,430)<div >The Atlantic />
+			[70] (797,497)<div  />
+				[71] (797,497)<span >How To Build A Life, de The Atlantic />
+			[72] (797,584)<div  />
+				[73] (744,572)<span >Apr 22, 2025 />
+				[74] (774,572)<span >· />
+				[75] (799,572)<span >46 fuentes />
+	[76] (854,676)<button aria-label='Ver todos los cuadernos destacados' class='mdc-button mat-mdc-button-base see-all-button mdc-button--outlined mat-mdc-outlined-button mat-unthemed'>chevron_right />
+		Ver todo
+		chevron_right
+	Cuadernos recientes
+	[77] (195,992)<mat-card class='mat-mdc-card mdc-card create-new-action-button mat-mdc-card-outlined mdc-card--outlined' role='button' />
+		[78] (195,992)<mat-card-content  />
+			[79] (195,961)<div  />
+				[80] (195,961)<mat-icon class='mat-icon notranslate create-new-action-button-icon google-symbols mat-icon-no-color' role='img'>add />
+	[81] (396,992)<mat-card  />
+		[82] (396,992)<button class='mat-ripple primary-action-button' />
+		[83] (332,901)<div >🏢 />
+		[84] (462,906)<project-action-button  />
+			[85] (462,896)<button aria-label='Menú de acciones del proyecto' class='mdc-button mat-mdc-button-base mat-mdc-menu-trigger project-button-more mat-mdc-button mat-unthemed'>more_vert />
+				more_vert
+		Guía Integral para la Formalización de Empresas en Chile
+	[86] (596,992)<mat-card  />
+		[87] (596,992)<button class='mat-ripple primary-action-button' />
+		[88] (533,901)<div >💰 />
+		[89] (662,929)<project-action-button  />
+			[90] (662,896)<button aria-label='Menú de acciones del proyecto' class='mdc-button mat-mdc-button-base mat-mdc-menu-trigger project-button-more mat-mdc-button mat-unthemed'>more_vert />
+				more_vert
+	[91] (797,992)<mat-card  />
+		[92] (797,992)<button class='mat-ripple primary-action-button' />
+		[93] (734,901)<div >🇨🇱 />
+		[94] (863,906)<project-action-button  />
+			[95] (863,896)<button aria-label='Menú de acciones del proyecto' class='mdc-button mat-mdc-button-base mat-mdc-menu-trigger project-button-more mat-mdc-button mat-unthemed'>more_vert />
+				more_vert
+		Servicios de Administración de Empresas

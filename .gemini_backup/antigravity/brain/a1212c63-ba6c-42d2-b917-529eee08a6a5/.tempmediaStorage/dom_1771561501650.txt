@@ -1,0 +1,248 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (30,33)<a href='../index.html' id='lnkHeaderHome' />
+	[1] (28,35)<img  />
+Administrador de archivos
+[2] (659,34)<label id='lblSearch'>Buscar />
+[3] (724,35)<select class='form-control input-sm' id='searchdir' />
+[4] (780,34)<label id='lblFor'>for />
+[5] (840,35)<input class='form-control input-sm' id='searchbox' />
+[6] (903,35)<input class='btn btn-sm btn-primary' id='btnSearch' />
+[7] (959,35)<a class='btn btn-sm btn-default' href='javascript:void(0)' id='btnSettings'>Configuración />
+	[8] (933,36)<span  />
+[9] (30,92)<li id='action-newfile' />
+	[10] (30,92)<a class='btn btn-link' href='javascript:void(0)' title='Nuevo archivo'>Archivo />
+		[11] (13,91)<span  />
+[12] (91,92)<li id='action-newfolder' />
+	[13] (91,92)<a class='btn btn-link' href='javascript:void(0)' title='Nueva carpeta'>Carpeta />
+		[14] (73,91)<span  />
+[15] (149,92)<li class='disabled' id='action-copy'>Copiar />
+	Copiar
+[16] (204,92)<li class='disabled' id='action-move'>Mover />
+	Mover
+[17] (260,92)<li id='action-upload' />
+	[18] (260,92)<a class='btn btn-link' href='javascript:void(0)' title='Cargar'>Cargar />
+		[19] (244,92)<i  />
+[20] (323,92)<li class='disabled' id='action-download'>Descargar />
+	Descargar
+[21] (390,92)<li class='disabled' id='action-delete'>Eliminar />
+	Eliminar
+[22] (457,92)<li class='divider disabled' id='action-restore'>Restaurar />
+	Restaurar
+[23] (544,92)<li class='disabled' id='action-rename'>Cambiar nombre />
+	Cambiar nombre
+[24] (620,92)<li class='disabled' id='action-edit'>Editar />
+	Editar
+[25] (687,92)<li class='disabled' id='action-htmledit'>Editor HTML />
+	Editor HTML
+[26] (762,92)<li class='disabled' id='action-chmod'>Permisos />
+	Permisos
+[27] (818,92)<li class='divider disabled' id='action-view'>Ver />
+	Ver
+[28] (872,92)<li class='disabled' id='action-extract'>Extraer />
+	Extraer
+[29] (938,92)<li class='disabled' id='action-compress'>Comprimir />
+	Comprimir
+[30] (109,146)<input class='form-control' id='location' />
+[31] (197,146)<button class='btn btn-default' id='btnGo'>Ir />
+[32] (107,199)<button class='btn btn-default btn-block' id='collapseAll'>Contraer todo />
+[33] (25,251)<td  />
+[34] (77,250)<span >(/home/ingelyvc) />
+	[35] (38,251)<span  />
+[36] (37,281)<td  />
+[37] (59,280)<span >.cagefs />
+[38] (37,311)<td  />
+[39] (59,310)<span >.caldav />
+[40] (37,341)<td  />
+[41] (67,340)<span >.cl.selector />
+[42] (37,371)<td  />
+[43] (59,370)<span >.cpanel />
+[44] (37,401)<td  />
+[45] (63,401)<span >.cphorde />
+[46] (37,432)<td  />
+[47] (68,431)<span >.htpasswds />
+[48] (37,462)<td  />
+[49] (59,461)<span >.koality />
+[50] (37,492)<td  />
+[51] (57,491)<span >.razor />
+[52] (37,522)<td  />
+[53] (70,521)<span >.softaculous />
+[54] (37,552)<td  />
+[55] (75,551)<span >.spamassassin />
+[56] (37,582)<td  />
+[57] (72,581)<span >.subaccounts />
+[58] (37,612)<td  />
+[59] (56,612)<span >.trash />
+[60] (37,642)<td  />
+[61] (51,642)<span >etc />
+[62] (37,673)<td  />
+[63] (53,672)<span >logs />
+[64] (37,703)<td  />
+mail
+[65] (37,733)<td  />
+public_ftp
+[66] (37,763)<td  />
+public_html
+[67] (37,793)<td  />
+[68] (50,792)<span >ssl />
+[69] (37,823)<td  />
+[70] (53,822)<span >tmp />
+[71] (245,147)<li class='disabled' id='action-home'>Inicio />
+	Inicio
+[72] (312,147)<li class='disabled' id='action-navup'>Subir un nivel />
+	Subir un nivel
+[73] (378,147)<li class='disabled' id='action-navback'>Atrás />
+	Atrás
+[74] (434,147)<li class='disabled' id='action-navnext'>Reenviar />
+	Reenviar
+[75] (512,147)<li id='action-refresh' />
+	[76] (512,147)<a class='btn btn-link' href='javascript:void(0)'>Volver a cargar />
+		[77] (479,147)<i  />
+[78] (606,147)<li id='action-selectall' />
+	[79] (606,147)<a class='btn btn-link' href='javascript:void(0)'>Seleccionar todo />
+		[80] (570,147)<i  />
+[81] (710,147)<li class='divider disabled' id='action-unselectall'>Deseleccionar todo />
+	Deseleccionar todo
+[82] (805,147)<li id='action-viewtrash' />
+	[83] (805,147)<a class='btn btn-link' href='javascript:void(0)' title='Ver papelera'>Ver papelera />
+		[84] (777,146)<span  />
+[85] (893,147)<li class='disabled' id='action-emptytrash'>Vaciar papelera />
+	Vaciar papelera
+[86] (428,202)<th  />
+	[87] (428,202)<div  />
+		[88] (261,202)<span  />
+			[89] (261,202)<a class='yui-dt-sortable' href='yui-dt8-href-file' title='Click to sort ascending'>Nombre />
+[90] (646,202)<th  />
+	[91] (646,202)<div  />
+		[92] (633,202)<span  />
+			[93] (633,202)<a class='yui-dt-sortable' href='yui-dt8-href-size' title='Click to sort ascending'>Tamaño />
+[94] (744,202)<th  />
+	[95] (744,202)<div  />
+		[96] (709,202)<span  />
+			[97] (709,202)<a class='yui-dt-sortable' href='yui-dt8-href-mtime' title='Click to sort ascending'>Last Modified />
+[98] (868,202)<th  />
+	[99] (868,202)<div  />
+		[100] (821,202)<span  />
+			[101] (821,202)<a class='yui-dt-sortable' href='yui-dt8-href-mimetype' title='Click to sort ascending'>Tipo />
+[102] (962,202)<th  />
+	[103] (959,202)<div  />
+		[104] (949,202)<span  />
+			[105] (949,202)<a class='yui-dt-sortable' href='yui-dt8-href-nicemode' title='Click to sort ascending'>Permisos />
+[106] (607,613)<div class='yui-dt-bd' scrollable='true' />
+	.cagefs
+	4 KB
+	19 ene 2025, 20:53
+	httpd/unix-directory
+	[107] (959,247)<td  />
+		[108] (959,247)<div >0771 />
+	.caldav
+	4 KB
+	30 jun 2025, 9:11
+	httpd/unix-directory
+	[109] (959,289)<td  />
+		[110] (959,289)<div >0755 />
+	.cl.selector
+	4 KB
+	30 jun 2025, 9:11
+	httpd/unix-directory
+	[111] (959,331)<td  />
+		[112] (959,331)<div >0755 />
+	.cpanel
+	4 KB
+	Hoy, 1:24
+	httpd/unix-directory
+	[113] (959,373)<td  />
+		[114] (959,373)<div >0700 />
+	.cphorde
+	4 KB
+	20 ene 2025, 0:08
+	httpd/unix-directory
+	[115] (959,416)<td  />
+		[116] (959,416)<div >0700 />
+	.htpasswds
+	4 KB
+	19 ene 2025, 20:53
+	httpd/unix-directory
+	[117] (959,458)<td  />
+		[118] (959,458)<div >0750 />
+	.koality
+	4 KB
+	19 ene 2025, 22:28
+	httpd/unix-directory
+	[119] (959,500)<td  />
+		[120] (959,500)<div >0755 />
+	.razor
+	4 KB
+	Ayer, 15:37
+	httpd/unix-directory
+	[121] (959,542)<td  />
+		[122] (959,542)<div >0755 />
+	.softaculous
+	4 KB
+	19 ene 2025, 22:28
+	httpd/unix-directory
+	[123] (959,584)<td  />
+		[124] (959,584)<div >0711 />
+	.spamassassin
+	4 KB
+	19 ene 2025, 20:53
+	httpd/unix-directory
+	[125] (959,627)<td  />
+		[126] (959,627)<div >0700 />
+	.subaccounts
+	4 KB
+	30 jun 2025, 9:11
+	httpd/unix-directory
+	[127] (959,669)<td  />
+		[128] (959,669)<div >0700 />
+	.trash
+	4 KB
+	10 ene 2026, 17:05
+	httpd/unix-directory
+	[129] (959,711)<td  />
+		[130] (959,711)<div >0700 />
+	etc
+	4 KB
+	19 ene 2025, 20:53
+	httpd/unix-directory
+	[131] (959,753)<td  />
+		[132] (959,753)<div >0750 />
+	logs
+	4 KB
+	Ayer, 9:27
+	httpd/unix-directory
+	[133] (959,795)<td  />
+		[134] (959,795)<div >0700 />
+	mail
+	4 KB
+	30 jun 2025, 9:11
+	mail
+	[135] (959,838)<td  />
+		[136] (959,838)<div >0751 />
+	public_ftp
+	4 KB
+	19 ene 2025, 20:53
+	publicftp
+	[137] (959,880)<td  />
+		[138] (959,880)<div >0750 />
+	public_html
+	4 KB
+	12 feb 2026, 3:12
+	publichtml
+	[139] (959,922)<td  />
+		[140] (959,922)<div >0750 />
+	ssl
+	4 KB
+	17 feb 2026, 3:07
+	httpd/unix-directory
+	[141] (959,964)<td  />
+		[142] (959,964)<div >0755 />
+	tmp
+	4 KB
+	10 ene 2026, 17:07
+	httpd/unix-directory
+	0755
+
+</current_dom>

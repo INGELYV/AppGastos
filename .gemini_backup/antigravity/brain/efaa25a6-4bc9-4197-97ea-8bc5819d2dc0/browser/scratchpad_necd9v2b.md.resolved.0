@@ -1,0 +1,8 @@
+# Task: Disable Supabase Email Confirmation
+
+## Progress
+- [ ] Navigate to Supabase Auth Providers page (Failing due to browser connectivity issues)
+
+## Notes
+- Browser seems unable to open any URL at the moment.
+- Multiple attempts to open https://supabase.com and https://google.com timed out.

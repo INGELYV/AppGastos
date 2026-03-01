@@ -1,0 +1,8 @@
+# Task: Database Schema Evolution & Official Procedure
+
+- [ ] Research current setup & Supabase CLI availability [/]
+- [ ] Define Official Migration Procedure artifact [ ]
+- [ ] Create initial migration system structure [ ]
+- [ ] Implement marital status migration [ ]
+- [ ] Update frontend to support new schema persistence [ ]
+- [ ] Verify deployment flow [ ]

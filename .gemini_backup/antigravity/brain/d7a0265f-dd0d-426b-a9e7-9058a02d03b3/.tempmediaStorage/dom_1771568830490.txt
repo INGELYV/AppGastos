@@ -1,0 +1,76 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (54,73)<a href='../index.html' />
+	[1] (54,64)<img  />
+[2] (78,155)<a class='list-item__link' href='../index.html' id='tools-main-menu' />
+	[3] (23,155)<span class='list-item__icon' role='img' />
+	[4] (72,154)<span >Herramientas />
+[5] (78,212)<a class='list-item__link' href='../sitejet/index.html' id='cpanel-sitejet-plugin-main-menu' />
+	[6] (23,213)<span class='list-item__icon' role='img' />
+	[7] (73,212)<span >Sitejet Builder />
+[8] (78,287)<a class='list-item__link' href='../socialbee/index.html' id='cpanel-socialbee-plugin-main-menu' />
+	[9] (23,271)<span class='list-item__icon' role='img' />
+	[10] (71,286)<span >Social Media Management />
+[11] (78,396)<a class='list-item__link' href='../softaculous/index.live.php?act=wordpress' id='wp_softaculous-main-menu' />
+	[12] (24,363)<span class='list-item__icon' role='img' />
+	[13] (57,396)<span >WordPress Manager by Softaculous />
+[14] (798,43)<div class='header__search-wrapper empty' id='search-combobox' role='combobox' />
+	[15] (798,43)<input aria-label='Herramientas de búsqueda (/)' class='header__search-input' id='search-input' placeholder='Herramientas de búsqueda (/)' />
+[16] (943,43)<a aria-label='Notificaciones' href='../notifications/index.html.tt' id='notifications-link' />
+	[17] (943,43)<cp-icon  />
+		[18] (943,43)<cp-dir  />
+			[19] (943,43)<span  />
+				[20] (943,43)<div  />
+					[21] (943,43)<i  />
+[22] (971,43)<button aria-label='Menú de usuario' class='user-menu' id='user-menu-button' title='Menú de usuario' />
+	[23] (971,43)<cp-icon  />
+		[24] (971,43)<cp-dir  />
+			[25] (971,43)<span  />
+				[26] (971,43)<div  />
+					[27] (971,43)<i  />
+Cuota
+MB
+[28] (197,88)<label class='form-inline'>Ilimitada />
+	[29] (176,88)<input id='quota_unlimited' />
+	Ilimitada
+[30] (216,157)<input class='btn btn-primary' id='ftp_create_submit' />
+Cuentas FTP
+[31] (347,339)<input class='form-control' id='search_input' placeholder='Buscar' />
+[32] (553,339)<input class='btn btn-primary' id='search_button' />
+[33] (892,340)<label class='title'>Resultados por página />
+[34] (963,339)<select class='form-control' id='items_per_page' />
+[35] (207,410)<span >Iniciar sesión />
+[36] (338,410)<span >Ruta />
+[37] (486,410)<a class='sort-link' href='javascript:void(0)' id='pure_sort_diskused' />
+	[38] (485,410)<span >Uso />
+/
+[39] (516,410)<span >Cuota />
+Acciones
+No se encontró ninguna cuenta.
+Cuentas FTP especiales
+Las cuentas FTP especiales están vinculadas a aspectos de su cuenta de hosting y no pueden eliminarse. Si desea más información, consulte la
+[40] (815,637)<a href='//go.cpanel.net/FtpSpecial' id='lnkFtpSpecialDocumentation'>documentación 0 />
+.
+Tipo
+Iniciar sesión
+Ruta
+Uso / Cuota
+Acciones
+ingelyvc
+/home/ingelyvc
+14 /
+51200
+MB
+[41] (630,755)<button class='btn btn-link'>Configurar cliente FTP />
+	[42] (582,755)<span  />
+[43] (220,826)<label >Configuración manual />
+Nombre de usuario FTP:
+ingelyvc
+Servidor FTP:
+ftp.ingelyv.cl
+FTP y puerto FTPS explícito:
+21
+
+</current_dom>

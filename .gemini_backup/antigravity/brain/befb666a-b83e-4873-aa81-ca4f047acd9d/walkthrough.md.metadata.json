@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_WALKTHROUGH",
+  "summary": "Walkthrough documenting the installation of notebooklm-mcp and notebooklm-py, discovery that patches were pre-applied in v0.3.2, successful authentication, custom MCP server creation around notebooklm-py, and verified RPC call returning 5 notebooks.",
+  "updatedAt": "2026-02-24T21:38:27.539546800Z"
+}

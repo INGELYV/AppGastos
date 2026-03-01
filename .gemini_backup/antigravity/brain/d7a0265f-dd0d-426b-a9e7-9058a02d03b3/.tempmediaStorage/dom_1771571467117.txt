@@ -1,0 +1,134 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Omitir el contenido principal
+Omitir el contenido principal
+[0] (54,73)<a href='../index.html' />
+	[1] (54,64)<img  />
+[2] (78,155)<a class='list-item__link' href='../index.html' id='tools-main-menu' />
+	[3] (23,155)<span class='list-item__icon' role='img' />
+	[4] (72,154)<span >Herramientas />
+[5] (78,212)<a class='list-item__link' href='../sitejet/index.html' id='cpanel-sitejet-plugin-main-menu' />
+	[6] (23,213)<span class='list-item__icon' role='img' />
+	[7] (73,212)<span >Sitejet Builder />
+[8] (78,287)<a class='list-item__link' href='../socialbee/index.html' id='cpanel-socialbee-plugin-main-menu' />
+	[9] (23,271)<span class='list-item__icon' role='img' />
+	[10] (71,286)<span >Social Media Management />
+[11] (78,396)<a class='list-item__link' href='../softaculous/index.live.php?act=wordpress' id='wp_softaculous-main-menu' />
+	[12] (24,363)<span class='list-item__icon' role='img' />
+	[13] (57,396)<span >WordPress Manager by Softaculous />
+[14] (798,43)<div class='header__search-wrapper empty' id='search-combobox' role='combobox' />
+	[15] (798,43)<input aria-label='Herramientas de búsqueda (/)' class='header__search-input' id='search-input' placeholder='Herramientas de búsqueda (/)' />
+[16] (943,43)<a aria-label='Notificaciones' href='../notifications/index.html.tt' id='notifications-link' />
+	[17] (943,43)<cp-icon  />
+		[18] (943,43)<cp-dir  />
+			[19] (943,43)<span  />
+				[20] (943,43)<div  />
+					[21] (943,43)<i  />
+[22] (971,43)<button aria-label='Menú de usuario' class='user-menu' id='user-menu-button' title='Menú de usuario' />
+	[23] (971,43)<cp-icon  />
+		[24] (971,43)<cp-dir  />
+			[25] (971,43)<span  />
+				[26] (971,43)<div  />
+					[27] (971,43)<i  />
+Editor de zonas
+[28] (191,194)<a href='javascript:void(0)' />
+	[29] (191,194)<span >Dominios />
+Administrar zona
+El DNS convierte los nombres de dominio en direcciones IP que pueden ser leídas por los ordenadores. Use esta prestación para gestionar zonas DNS. Si desea más información al respecto, consulte la
+[30] (257,285)<a href='//go.cpanel.net/zoneeditor' id='lnkZoneEditorDocumentation'>documentación 0 />
+.
+Registros de zona para “ingelyv.cl”
+Configured nameservers for this zone:
+ns1.dns-principal-24.com
+ns2.dns-principal-24.com
+[31] (306,463)<input aria-label='Buscar' class='form-control ng-valid ng-touched ng-dirty' id='filterList_input' placeholder='Filtrar por nombre' title='Buscar' />
+[32] (451,463)<button aria-label='Buscar' class='btn btn-default' id='filterList_submit_btn' />
+	[33] (451,462)<span  />
+Filtro:
+[34] (223,512)<a href='javascript:void(0)' id='show_all_records_link' />
+	[35] (223,511)<span >Todo />
+[36] (249,512)<li  />
+	[37] (249,512)<a href='javascript:void(0)' id='show__A_records_link' />
+		[38] (249,511)<span >A />
+[39] (279,512)<li  />
+	[40] (279,512)<a href='javascript:void(0)' id='show__CNAME_records_link' />
+		[41] (279,511)<span >CNAME />
+[42] (314,512)<li  />
+	[43] (314,512)<a href='javascript:void(0)' id='show__SRV_records_link' />
+		[44] (314,511)<span >SRV />
+[45] (342,512)<li  />
+	[46] (342,512)<a href='javascript:void(0)' id='show__TXT_records_link' />
+		[47] (342,511)<span >TXT />
+<<
+<
+>
+>>
+Displaying 1 to 24 out of 24 items
+[48] (199,572)<button class='btn btn-default btn-sm add-record-btn dropdown-toggle' id='action_btn_list'>Acciones
+Haga clic para ver más opciones. />
+	[49] (216,574)<span  />
+	Haga clic para ver más opciones.
+Guardar todos los registros
+[50] (896,572)<button class='btn btn-default btn-sm add-record-btn' id='search_add_record_btn'>Añadir registro />
+	[51] (867,572)<span  />
+[52] (945,572)<button class='btn btn-default btn-sm dropdown-toggle' id='search_add_record_dropdown_btn'>Haga clic para ver más opciones. />
+	[53] (945,574)<span  />
+	Haga clic para ver más opciones.
+[54] (970,572)<button aria-label='additional actions menu' class='btn btn-default btn-sm dropdown-toggle' id='gearMenu' />
+	[55] (966,572)<i  />
+	[56] (975,574)<span  />
+[57] (195,635)<a class='sort-link' href='javascript:void(0)' id='sortByName' />
+	[58] (195,635)<span  />
+		[59] (195,635)<span >Nombre />
+[60] (412,635)<a class='sort-link' href='javascript:void(0)' id='sortByTTL' />
+	[61] (412,635)<span  />
+		[62] (412,635)<span >TTL />
+[63] (499,635)<a class='sort-link' href='javascript:void(0)' id='sortByType' />
+	[64] (499,635)<span  />
+		[65] (499,635)<span >Tipo />
+Registro
+Acciones
+mail.ingelyv.cl.
+14400
+CNAME
+ingelyv.cl
+[66] (836,699)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_CNAME_mail_ingelyv_cl__0'>Editar />
+	[67] (825,700)<span  />
+[68] (895,699)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_CNAME_mail_ingelyv_cl__0'>Eliminar />
+	[69] (879,700)<span  />
+ftp.ingelyv.cl.
+14400
+A
+107.190.131.66
+[70] (836,772)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_ftp_ingelyv_cl__1'>Editar />
+	[71] (825,772)<span  />
+[72] (895,772)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_ftp_ingelyv_cl__1'>Eliminar />
+	[73] (879,772)<span  />
+whm.ingelyv.cl.
+14400
+A
+107.190.131.66
+[74] (836,844)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_whm_ingelyv_cl__2'>Editar />
+	[75] (825,845)<span  />
+[76] (895,844)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_whm_ingelyv_cl__2'>Eliminar />
+	[77] (879,845)<span  />
+cpcalendars.ingelyv.cl.
+14400
+A
+107.190.131.66
+[78] (836,917)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_cpcalendars_ingelyv_cl__3'>Editar />
+	[79] (825,917)<span  />
+[80] (895,917)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_cpcalendars_ingelyv_cl__3'>Eliminar />
+	[81] (879,917)<span  />
+webdisk.ingelyv.cl.
+14400
+A
+107.190.131.66
+[82] (836,989)<button class='btn btn-outline-primary btn-sm' id='edit_btn_for_A_webdisk_ingelyv_cl__4'>Editar />
+	[83] (825,990)<span  />
+[84] (895,989)<button class='btn btn-outline-danger btn-sm' id='delete_btn_for_A_webdisk_ingelyv_cl__4'>Eliminar />
+	[85] (879,990)<span  />
+
+</current_dom>

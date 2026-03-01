@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary": "Plan to expand the NotebookLM MCP server from 7 to 32 tools by wrapping all public SDK methods across notebooks, sources, chat, notes, artifacts, research, settings, and sharing APIs.",
+  "updatedAt": "2026-02-24T21:47:44.808799700Z"
+}

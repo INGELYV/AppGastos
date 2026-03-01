@@ -1,0 +1,151 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+This site uses tracking technologies. You may opt in or opt out of the use of these technologies.
+[0] (52,906)<button class='fides-banner-button fides-banner-button-primary fides-reject-all-button' id='fides-reject-all-button' />
+	[1] (52,906)<span >Deny />
+[2] (126,906)<button class='fides-banner-button fides-banner-button-primary fides-accept-all-button' id='fides-accept-all-button' />
+	[3] (126,906)<span >Accept all />
+[4] (300,906)<button class='fides-banner-button fides-banner-button-tertiary fides-manage-preferences-button' id='fides-manage-preferences-button' />
+	[5] (300,906)<span >Consent Settings />
+[6] (97,56)<a class='link-module__Q1NRQq__link flex-1 flex flex-row items-center gap-2 pl-2.5 md:pr-1 py-2 min-w-0 group/owner-breadcrumb' href='/ingelyvs-projects' />
+	[7] (24,56)<span class='avatar-module__rHmbGW__avatar !border-0 after:!border-0' role='img' />
+	[8] (111,56)<span  />
+		[9] (87,56)<span >ingelyv's projects />
+		[10] (162,56)<span  />
+			[11] (162,56)<span >Hobby />
+[12] (199,56)<button class='relative group/scope-button flex-none flex flex-row items-center py-2 h-[inherit] text-left [font:inherit] [-webkit-tap-highlight-color:transparent] bg-transparent text-inherit rounded-[inherit] hover:bg-gray-100 focus-visible:bg-gray-100 cursor-pointer min-w-0 z-10 px-0 gap-0 before:absolute before:-inset-2 before:content-[""] font-medium' />
+[13] (109,147)<button class='relative z-[calc(var(--header-zindex)_+_1)] cursor-pointer overflow-visible border-0 bg-transparent p-0 [webkit-tap-highlight-color:transparent] focus-visible:outline-focus focus-visible:outline-2 focus-visible:outline-offset-[3px] rounded-full md:rounded h-9 w-full md:cursor-text pointer-events-auto' />
+	[14] (109,147)<span  />
+		[15] (22,147)<span  />
+		[16] (109,147)<span >Find… />
+		[17] (196,147)<span  />
+			[18] (196,147)<kbd  />
+				[19] (196,147)<span >F />
+[20] (109,540)<nav class='overflow-x-clip overflow-y-auto pt-2 pb-10 md:py-2 md:h-full overscroll-none max-md:h-[628px] max-md:max-h-[calc(100svh_-_108px)] max-md:shadow-modal max-md:rounded-[16px] max-md:bg-background-100 max-md:dark:bg-gray-100 sidebar-module__J4DTiG__hideScrollbar' scrollable='true' />
+	[21] (109,235)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group bg-gray-200 active:bg-gray-300 @md-page:pl-0.5' href='/ingelyvs-projects' />
+		[22] (24,235)<div  />
+		[23] (125,235)<span  />
+			[24] (61,235)<span >Projects />
+	[25] (109,309)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='/ingelyvs-projects/~/deployments' />
+		[26] (24,309)<div  />
+		[27] (125,309)<span  />
+			[28] (75,309)<span >Deployments />
+	[29] (109,382)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='/ingelyvs-projects/~/logs' />
+		[30] (24,382)<div  />
+		[31] (125,382)<span  />
+			[32] (52,382)<span >Logs />
+	[33] (109,456)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='/ingelyvs-projects/~/analytics' />
+		[34] (24,456)<div  />
+		[35] (125,456)<span  />
+			[36] (64,456)<span >Analytics />
+	[37] (109,530)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='/ingelyvs-projects/~/speed-insights' />
+		[38] (24,530)<div  />
+		[39] (125,530)<span  />
+			[40] (79,530)<span >Speed Insights />
+	[41] (109,603)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='/ingelyvs-projects/~/observability' />
+		[42] (24,603)<div  />
+		[43] (112,603)<span  />
+			[44] (75,603)<span >Observability />
+		[45] (196,603)<span  />
+	[46] (109,677)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 @md-page:pl-0.5' href='/ingelyvs-projects/~/firewall' />
+		[47] (24,677)<div  />
+		[48] (125,677)<span  />
+			[49] (60,677)<span >Firewall />
+	Domains
+	Integrations
+	Storage
+	Flags
+ingelyv
+[50] (219,501)<button aria-label='Toggle sidebar' class='absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 size-6 rounded-full bg-background-100 border border-gray-400 grid place-content-center opacity-0 group-hover:opacity-100 cursor-pointer hover:bg-gray-100 hover:border-gray-500 before:absolute before:-inset-x-2 before:-inset-y-6 before:content-[''] [html.sidebar-collapsed_&]:hidden [html.sidebar-gesture-active_&]:!opacity-0 [html.sidebar-gesture-active_&]:pointer-events-none' />
+[51] (303,55)<span class='link-module__Q1NRQq__link flex-1 flex flex-row items-center gap-2 pl-2.5 md:pr-1 py-2 min-w-0 group/owner-breadcrumb' role='link' />
+	[52] (247,55)<span aria-label='Other' class='avatar-module__rHmbGW__avatar !border-0 after:!border-0 bg-background-100/80 shadow-[0_0_0_1px] shadow-background-100 backdrop-blur-[2px]' role='img' />
+		[53] (247,55)<img  />
+	[54] (316,55)<span  />
+		[55] (316,55)<span >app-control-horario />
+[56] (386,55)<button class='relative group/scope-button flex-none flex flex-row items-center py-2 h-[inherit] text-left [font:inherit] [-webkit-tap-highlight-color:transparent] bg-transparent text-inherit rounded-[inherit] hover:bg-gray-100 focus-visible:bg-gray-100 cursor-pointer min-w-0 z-10 px-0 gap-0 before:absolute before:-inset-2 before:content-[""] font-medium' />
+[57] (415,55)<a aria-label='Back to team view' class='link-module__Q1NRQq__link rounded flex flex-row items-center px-1.5 py-2 bg-transparent cursor-pointer min-w-0 text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 opacity-0 group-hover:opacity-100 focus:opacity-100 transition-[opacity,transform] delay-75 -translate-x-0.5 group-hover:translate-x-0 focus:translate-x-0' href='/ingelyvs-projects' title='Back to team view' />
+	[58] (415,55)<span  />
+Overview
+[59] (969,55)<button aria-label='Open page actions menu' class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset geist-new-themed geist-new-tertiary geist-new-tertiary-fill button-module__QyrFCa__tertiary button-module__QyrFCa__shape button-module__QyrFCa__invert' />
+	[60] (969,55)<span  />
+[61] (543,199)<input aria-label='Search' class='input-module__q7zwrG__input' id='input-_r_6_' placeholder='Search Projects…' />
+[62] (256,199)<label  />
+[63] (847,199)<button aria-label='Filter and Sort Projects' class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset button-module__QyrFCa__secondary button-module__QyrFCa__shape button-module__QyrFCa__invert' id='menu-button-_r_f_' />
+	[64] (847,199)<span  />
+[65] (925,199)<button class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset geist-hide-on-mobile button-module__QyrFCa__invert' id='menu-button-_r_i_' />
+	[66] (913,199)<span >Add New... />
+	[67] (963,199)<span  />
+[68] (262,319)<a class='link-module__Q1NRQq__link text-label-14 font-medium text-gray-1000 w-fit hover:underline' href='/ingelyvs-projects/~/usage'>Usage />
+[69] (344,430)<a class='link-module__Q1NRQq__link min-w-0 text-inherit no-underline hover:underline [&>svg]:align-middle [&:not(:hover)>svg]:hidden [&>svg]:ml-1 text-label-14 m-0 font-medium leading-6' href='/ingelyvs-projects/~/usage'>Last 30 days />
+[70] (471,430)<button class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset !h-6 !px-2 *:text-label-12 *:px-0 *:font-medium button-module__QyrFCa__small button-module__QyrFCa__invert' />
+	[71] (471,430)<span >Upgrade />
+[72] (375,518)<a class='link-module__Q1NRQq__link items-center flex h-8 min-w-0 flex-1 flex-row gap-1.5 p-2' href='/ingelyvs-projects/~/usage/networking-edge-requests' />
+	[73] (259,518)<div class='gauge-module__U3a4pa__circle shrink-0 *:size-4 gauge-module__U3a4pa__animate' role='progressbar' />
+	[74] (363,518)<span >Edge Requests />
+	[75] (479,518)<span >79
+/ />
+		[76] (490,518)<span >1M />
+[77] (375,582)<a class='link-module__Q1NRQq__link items-center flex h-8 min-w-0 flex-1 flex-row gap-1.5 p-2' href='/ingelyvs-projects/~/usage/networking-fast-data-transfer' />
+	[78] (259,582)<div class='gauge-module__U3a4pa__circle shrink-0 *:size-4 gauge-module__U3a4pa__animate' role='progressbar' />
+	[79] (339,582)<span >Fast Data Transfer />
+	[80] (455,582)<span >1,88 MB
+/ />
+		[81] (480,581)<span >100 GB />
+[82] (375,645)<a class='link-module__Q1NRQq__link items-center flex h-8 min-w-0 flex-1 flex-row gap-1.5 p-2' href='/ingelyvs-projects/~/usage/networking-fast-origin-transfer' />
+	[83] (259,645)<div class='gauge-module__U3a4pa__circle shrink-0 *:size-4 gauge-module__U3a4pa__animate' role='progressbar' />
+	[84] (359,645)<span >Fast Origin Transfer />
+	[85] (475,645)<span >0
+/ />
+		[86] (483,645)<span >10 GB />
+[87] (259,709)<div class='gauge-module__U3a4pa__circle shrink-0 *:size-4 gauge-module__U3a4pa__animate' role='progressbar' />
+[88] (368,709)<span >Edge Request CPU Duration />
+[89] (484,709)<span >0
+/ />
+	[90] (492,709)<span >1h />
+Microfrontends Routing
+0
+/
+50K
+ISR Reads
+0
+/
+1M
+ISR Writes
+0
+/
+200K
+Function Invocations
+0
+/
+1M
+[91] (375,733)<button aria-label='Show More Usage' class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset z-[2] absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 @max-smd-page:hidden button-module__QyrFCa__secondary button-module__QyrFCa__shape button-module__QyrFCa__circle button-module__QyrFCa__tiny button-module__QyrFCa__invert' />
+	[92] (375,733)<span  />
+Alerts
+Get alerted for anomalies
+Automatically monitor your projects for anomalies and get notified.
+Projects
+[93] (756,534)<a class='link-module__Q1NRQq__link absolute inset-0' href='/ingelyvs-projects/app-control-horario' />
+[94] (559,448)<a class='link-module__Q1NRQq__link h-8' href='/ingelyvs-projects/app-control-horario' />
+	[95] (559,448)<div  />
+		[96] (559,448)<span class='avatar-module__rHmbGW__avatar cursor-pointer' role='img' />
+			[97] (559,448)<img  />
+[98] (642,426)<a class='link-module__Q1NRQq__link min-w-0 no-underline hover:underline [&>svg]:align-middle [&:not(:hover)>svg]:hidden [&>svg]:ml-1 text-label-14 font-medium text-gray-1000 h-5 w-fit max-w-full' href='/ingelyvs-projects/app-control-horario' />
+	[99] (642,426)<span  />
+		[100] (606,426)<span >app-co />
+		[101] (645,426)<span >ntrol-h />
+		[102] (680,426)<span >orario />
+[103] (686,470)<a class='link-module__Q1NRQq__link min-w-0 no-underline hover:underline [&>svg]:align-middle [&:not(:hover)>svg]:hidden [&>svg]:ml-1 text-label-14 text-gray-900 h-5 truncate w-fit leading-5 max-w-full' href='https://app-control-horario-three.vercel.app'>app-control-horario-three.vercel.app />
+[104] (911,448)<a class='link-module__Q1NRQq__link inline-flex' href='/ingelyvs-projects/app-control-horario#production-checklist' />
+	[105] (911,448)<span class='tooltip-module__VEGyfq__container' />
+		[106] (911,448)<div class='gauge-module__U3a4pa__circle text-blue-900 gauge-module__U3a4pa__animate' role='progressbar' />
+			[107] (911,448)<div  />
+				[108] (911,448)<span  />
+[109] (952,448)<button aria-label='Project Menu' class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset geist-new-themed geist-new-tertiary geist-new-tertiary-fill button-module__QyrFCa__tertiary button-module__QyrFCa__shape button-module__QyrFCa__small button-module__QyrFCa__invert' id='menu-button-_r_19_' />
+	[110] (952,448)<span  />
+[111] (756,598)<a class='link-module__Q1NRQq__link min-w-0 no-underline hover:underline [&>svg]:align-middle [&:not(:hover)>svg]:hidden [&>svg]:ml-1 text-label-14 text-blue-900 h-5' href='/ingelyvs-projects/app-control-horario/settings/git'>Connect Git Repository />
+[112] (564,641)<div  />
+	[113] (564,641)<span >2h ago />
+
+</current_dom>

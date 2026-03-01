@@ -1,0 +1,92 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (500,501)<div  />
+	[1] (21,47)<a class='items-center justify-center flex-shrink-0 hidden md:flex' href='/dashboard/org/jxzurusvxhswukzbhzoq' />
+		[2] (21,47)<img  />
+	[3] (109,47)<a class='flex items-center gap-2 flex-shrink-0 text-sm' href='/dashboard/org/jxzurusvxhswukzbhzoq' />
+		[4] (99,47)<span >INGELYV />
+		[5] (146,47)<div >Free />
+	[6] (176,47)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs h-[26px] px-1.5 py-4 [&_svg]:w-5 [&_svg]:h-5 ml-1' />
+		[7] (176,47)<div  />
+	[8] (740,47)<span class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs px-2.5 py-1 rounded-full h-[32px] text-foreground-light hover:text-foreground' />
+		[9] (740,47)<span >Feedback />
+	[10] (833,47)<button class='px-4 py-2 whitespace-nowrap border-input text-sm hover:bg-accent hover:text-accent-foreground ring-offset-background disabled:pointer-events-none disabled:opacity-50 group flex-grow h-[30px] pl-1.5 md:pl-2 pr-1 items-center justify-between text-foreground-lighter border hover:bg-opacity-100 hover:border-stronger focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-border-strong focus-visible:ring-offset-1 focus-visible:ring-offset-background transition hidden md:flex md:min-w-32 xl:min-w-32 rounded-full bg-transparent [&_.command-shortcut>div]:border-none [&_.command-shortcut>div]:pr-2 [&_.command-shortcut>div]:bg-transparent [&_.command-shortcut>div]:text-foreground-lighter' />
+		[11] (819,47)<div  />
+			[12] (828,47)<p >Search... />
+		[13] (869,47)<div  />
+			[14] (869,47)<div  />
+				[15] (873,47)<span >K />
+	[16] (908,47)<button class='relative cursor-pointer space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground bg-transparent border-strong hover:border-foreground-muted focus-visible:outline-border-strong data-[state=open]:border-stronger data-[state=open]:outline-border-strong text-xs rounded-full w-[32px] h-[32px] flex items-center justify-center p-0 group pointer-events-auto' id='help-dropdown-button' />
+		[17] (908,47)<span  />
+	[18] (942,47)<button class='relative cursor-pointer space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground bg-transparent border-strong hover:border-foreground-muted focus-visible:outline-border-strong data-[state=open]:border-stronger data-[state=open]:outline-border-strong text-xs rounded-full w-[32px] h-[32px] flex items-center justify-center p-0 group pointer-events-auto' id='advisor-center-trigger' />
+		[19] (942,47)<span  />
+	[20] (976,47)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 text-foreground bg-alternative dark:bg-muted hover:bg-selection border-strong hover:border-stronger focus-visible:outline-brand-600 data-[state=open]:bg-selection data-[state=open]:outline-brand-600 data-[state=open]:border-button-hover text-xs border flex-shrink-0 [&>span]:flex px-0 py-0 rounded-full overflow-hidden h-8 w-8' id='radix-:r19:' />
+		[21] (976,47)<span  />
+			[22] (976,47)<figure  />
+	[23] (20,143)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/org/jxzurusvxhswukzbhzoq'>Projects />
+		Projects
+	[24] (20,211)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/org/jxzurusvxhswukzbhzoq/team'>Team />
+		Team
+	[25] (20,279)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/org/jxzurusvxhswukzbhzoq/integrations'>Integrations />
+		Integrations
+	[26] (20,347)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/org/jxzurusvxhswukzbhzoq/usage'>Usage />
+		Usage
+	[27] (20,414)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/org/jxzurusvxhswukzbhzoq/billing'>Billing />
+		Billing
+	[28] (20,482)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/org/jxzurusvxhswukzbhzoq/general'>Organization settings />
+		Organization settings
+	[29] (20,959)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs py-1 h-[26px] w-min px-1.5 mx-0.5' id='radix-:r1o:' />
+		[30] (20,959)<div  />
+	Projects
+	[31] (164,376)<input class='flex rounded-md border border-control read-only:border-button bg-foreground/[.026] file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-foreground-muted read-only:text-foreground-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background-control focus-visible:ring-offset-2 focus-visible:ring-offset-foreground-muted disabled:cursor-not-allowed disabled:text-foreground-muted aria-[] aria-[invalid=true]:bg-destructive-200 aria-[invalid=true]:border-destructive-400 aria-[invalid=true]:focus:border-destructive aria-[invalid=true]:focus-visible:border-destructive h-[26px] text-xs px-2.5 py-1 pl-7 w-32 md:w-64' placeholder='Search for a project' />
+	[32] (313,376)<div class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 text-foreground border border-dashed border-strong hover:border-stronger bg-transparent focus-visible:outline-border-strong data-[state=open]:border-stronger data-[state=open]:outline-border-strong text-xs px-2.5 py-1 h-[26px]' />
+		[33] (303,376)<span  />
+			[34] (303,376)<span >Status />
+		[35] (330,376)<div  />
+	[36] (407,376)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground bg-alternative dark:bg-muted hover:bg-selection border-strong hover:border-stronger focus-visible:outline-brand-600 data-[state=open]:bg-selection data-[state=open]:outline-brand-600 data-[state=open]:border-button-hover text-xs px-2.5 py-1 h-[26px]' id='radix-:r23:' />
+		[37] (367,376)<div  />
+		[38] (416,376)<span >Sorted by
+name />
+	[39] (849,376)<button class='inline-flex items-center justify-center rounded-md text-sm font-medium text-foreground-light data-[state=on]:bg-surface-300 data-[state=on]:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 ring-offset-background hover:bg-surface-300 transition-all bg-transparent h-[26px] w-[26px] p-0' role='radio' />
+	[40] (875,376)<button class='inline-flex items-center justify-center rounded-md text-sm font-medium text-foreground-light data-[state=on]:bg-surface-300 data-[state=on]:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 ring-offset-background hover:bg-surface-300 transition-all bg-transparent h-[26px] w-[26px] p-0' role='radio' />
+	[41] (940,376)<a class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border bg-brand-400 dark:bg-brand-500 hover:bg-brand/80 dark:hover:bg-brand/50 text-foreground border-brand-500/75 dark:border-brand/30 hover:border-brand-600 dark:hover:border-brand focus-visible:outline-brand-600 data-[state=open]:bg-brand-400/80 dark:data-[state=open]:bg-brand-500/80 data-[state=open]:outline-brand-600 text-xs px-2.5 py-1 h-[26px]' href='/dashboard/new/jxzurusvxhswukzbhzoq' />
+		[42] (908,376)<div  />
+		[43] (949,376)<span >New project />
+	[44] (284,610)<a class='group text-left bg-surface-100 border border-surface rounded-md p-5 flex flex-row transition ease-in-out duration-150 cursor-pointer hover:bg-surface-200 hover:border-control min-h-32 md:min-h-44 h-44 !px-0 group pt-5 pb-0 overflow-hidden relative' href='/dashboard/project/sigovpdgkqnliwpuaile' />
+		[45] (284,629)<div  />
+			[46] (284,559)<div  />
+				[47] (284,524)<div  />
+					[48] (284,502)<div  />
+						[49] (122,502)<h5 >control-horario />
+						[50] (486,502)<div  />
+							[51] (486,499)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs py-1 w-6 h-6 px-0' id='radix-:r3e:' />
+								[52] (486,499)<div  />
+					[53] (284,552)<p >AWS | sa-east-1 />
+				[54] (284,623)<div  />
+					[55] (93,623)<div  />
+						[56] (93,623)<div >Active />
+					[57] (136,623)<div  />
+						[58] (136,623)<div >nano />
+	[59] (757,610)<a class='group text-left bg-surface-100 border border-surface rounded-md p-5 flex flex-row transition ease-in-out duration-150 cursor-pointer hover:bg-surface-200 hover:border-control min-h-32 md:min-h-44 h-44 !px-0 group pt-5 pb-0 overflow-hidden relative' href='/dashboard/project/nqyjktowxzzuntislgrb' />
+		[60] (757,629)<div  />
+			[61] (757,556)<div  />
+				[62] (757,524)<div  />
+					[63] (757,502)<div  />
+						[64] (575,502)<h5 >Project1 />
+						[65] (959,502)<div  />
+							[66] (959,499)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs py-1 w-6 h-6 px-0' id='radix-:r3g:' />
+								[67] (959,499)<div  />
+					[68] (757,552)<p >AWS | sa-east-1 />
+				[69] (757,620)<div  />
+					[70] (566,620)<div  />
+						[71] (566,620)<div >Paused />
+			[72] (757,720)<div  />
+				[73] (757,720)<div class='w-full p-5 pb-[1.25rem] flex flex-row gap-x-2 items-center' role='alert' />
+					[74] (555,720)<div  />
+					[75] (771,720)<div  />
+						[76] (611,720)<p >Project is paused />
+						[77] (662,720)<button  />
+
+</current_dom>

@@ -1,0 +1,12 @@
+Skip to content
+Sign in to GitHub
+[0] (624,370)<button aria-label='Dismiss this message' class='flash-close js-flash-close' />
+Incorrect username or password.
+[1] (500,467)<label >Username or email address />
+[2] (500,536)<input class='form-control  js-login-field' id='login_field' />
+[3] (500,629)<label >Password />
+[4] (500,697)<input class='form-control form-control js-password-field' id='password' />
+[5] (603,629)<a class='label-link position-absolute top-0 right-0' href='/password_reset' id='forgot-password'>Forgot password? />
+[6] (500,809)<input class='btn btn-primary btn-block js-sign-in-button' />
+or
+Continue with Google

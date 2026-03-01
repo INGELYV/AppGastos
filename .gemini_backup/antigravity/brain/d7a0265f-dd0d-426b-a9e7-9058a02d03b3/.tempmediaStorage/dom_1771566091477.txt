@@ -1,0 +1,18 @@
+WebHostChile
+Ingresar
+Inicia sesión para acceder al área de clientes.
+[0] (623,336)<fieldset  />
+	[1] (549,193)<label >Nombre de usuario />
+	[2] (623,243)<input class='form-control' id='login_username' placeholder='Nombre de usuario' />
+	[3] (535,308)<label >Contraseña />
+	[4] (623,358)<input class='form-control' id='login_password' placeholder='Contraseña' />
+	[5] (576,423)<label >Recordarme en este ordenador />
+		[6] (518,420)<input id='login_remember_me' />
+	[7] (623,472)<button class='btn btn-success btn-block'>Ingresar />
+		[8] (603,472)<i  />
+[9] (576,545)<a href='/clientes/cliente/login/reset/'>Restablecer mi contraseña />
+[10] (593,576)<a href='/clientes/cliente/login/forgot/'>He olvidado mi nombre de usuario />
+>
+Copyright © 2026
+[11] (474,712)<a href='http://www.webhostchile.cl/'>WEBHOSTCHILE.CL />
+. Todos los derechos reservados.

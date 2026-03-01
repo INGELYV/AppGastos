@@ -1,0 +1,42 @@
+# Despliegue del Sitio Web INGELYV SPA
+
+## Resumen
+Se desplegó exitosamente el nuevo sitio web de INGELYV SPA en el servidor de Web Host Chile. Todos los archivos fueron subidos al directorio `public_html` mediante FTP.
+
+## Archivos Subidos (11 total)
+
+| Archivo | Tipo | Estado |
+|---------|------|--------|
+| [index.html](file:///c:/Users/INGELYV%20SPA/Desktop/SITIO%20WEB%20INGELYV%20SPA/SITIO%20WEB%20INGELYV%20SPA/index.html) | Página principal | ✅ |
+| [servicios.html](file:///c:/Users/INGELYV%20SPA/Desktop/SITIO%20WEB%20INGELYV%20SPA/SITIO%20WEB%20INGELYV%20SPA/servicios.html) | Página de servicios | ✅ |
+| [nosotros.html](file:///c:/Users/INGELYV%20SPA/Desktop/SITIO%20WEB%20INGELYV%20SPA/SITIO%20WEB%20INGELYV%20SPA/nosotros.html) | Página sobre nosotros | ✅ |
+| [contacto.html](file:///c:/Users/INGELYV%20SPA/Desktop/SITIO%20WEB%20INGELYV%20SPA/SITIO%20WEB%20INGELYV%20SPA/contacto.html) | Página de contacto | ✅ |
+| [css/styles.css](file:///c:/Users/INGELYV%20SPA/Desktop/SITIO%20WEB%20INGELYV%20SPA/SITIO%20WEB%20INGELYV%20SPA/css/styles.css) | Estilos CSS | ✅ |
+| [js/main.js](file:///c:/Users/INGELYV%20SPA/Desktop/SITIO%20WEB%20INGELYV%20SPA/SITIO%20WEB%20INGELYV%20SPA/js/main.js) | JavaScript | ✅ |
+| `Logo INGELYV SPA.png` | Logo | ✅ |
+| `img/ecosistema-ingelyv.png` | Imagen ecosistema | ✅ |
+| `Profe German Camisa Azul sin Lentes.jpg` | Foto fundador | ✅ |
+| `Igor Labbe Sepulveda INGELYV.jpg` | Foto fundador | ✅ |
+| [qr_whatsapp_INGELYV.png](file:///c:/Users/INGELYV%20SPA/Desktop/SITIO%20WEB%20INGELYV%20SPA/SITIO%20WEB%20INGELYV%20SPA/qr_whatsapp_INGELYV.png) | QR WhatsApp | ✅ |
+
+## Verificación Visual
+
+````carousel
+![Homepage - Hero Section con paneles split](C:\Users\INGELYV SPA\.gemini\antigravity\brain\d7a0265f-dd0d-426b-a9e7-9058a02d03b3\new_site_top_1771570627993.png)
+<!-- slide -->
+![Homepage - Sección Soluciones Integrales](C:\Users\INGELYV SPA\.gemini\antigravity\brain\d7a0265f-dd0d-426b-a9e7-9058a02d03b3\new_site_bottom_1771570636074.png)
+````
+
+## Credenciales FTP Creadas
+
+- **Usuario:** `deploy@ingelyv.cl`
+- **Servidor:** `ftp.ingelyv.cl`
+- **Puerto:** `21`
+- **Directorio:** `/public_html`
+
+> [!IMPORTANT]
+> ## Acción Requerida: Cambio de DNS
+> El dominio `www.ingelyv.cl` actualmente apunta a **Odoo** (`ingelyv.odoo.com`) via CNAME. Para que el nuevo sitio sea visible, se debe cambiar el DNS:
+> 1. Eliminar el registro CNAME de `www` que apunta a `ingelyv.odoo.com`
+> 2. Crear un registro **A** apuntando a `107.190.131.66`
+> 3. Verificar que `ingelyv.cl` (sin www) también apunte a `107.190.131.66`

@@ -1,0 +1,81 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Confirmar eliminación
+¿Está seguro de que desea eliminar este registro?
+Continuar
+[0] (628,273)<button class='btn btn-link btn-sm' id='modalCancelBtn'>Cancelar />
+Omitir el contenido principal
+Omitir el contenido principal
+Herramientas
+Sitejet Builder
+Social Media Management
+WordPress Manager by Softaculous
+Editor de zonas
+Dominios
+Administrar zona
+El DNS convierte los nombres de dominio en direcciones IP que pueden ser leídas por los ordenadores. Use esta prestación para gestionar zonas DNS. Si desea más información al respecto, consulte la
+documentación 0
+.
+Registros de zona para “ingelyv.cl”
+Configured nameservers for this zone:
+ns1.dns-principal-24.com
+ns2.dns-principal-24.com
+Filtro:
+Todo
+A
+CNAME
+MX
+SRV
+TXT
+<<
+<
+>
+>>
+Displaying 1 to 25 out of 25 items
+Acciones
+Haga clic para ver más opciones.
+Guardar todos los registros
+Añadir registro
+Haga clic para ver más opciones.
+Nombre
+TTL
+Tipo
+Registro
+Acciones
+ingelyv.cl.
+14400
+MX
+Prioridad:
+0
+Destino:
+ingelyv.cl
+Editar
+Eliminar
+mail.ingelyv.cl.
+14400
+CNAME
+ingelyv.cl
+Editar
+Eliminar
+ftp.ingelyv.cl.
+14400
+A
+107.190.131.66
+Editar
+Eliminar
+whm.ingelyv.cl.
+14400
+A
+107.190.131.66
+Editar
+Eliminar
+cpcalendars.ingelyv.cl.
+14400
+A
+107.190.131.66
+Editar
+Eliminar
+
+</current_dom>

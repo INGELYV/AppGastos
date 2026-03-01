@@ -1,0 +1,33 @@
+# Environment Setup Walkthrough
+
+The environment has been successfully prepared with all the necessary prerequisites for installing an MCP server.
+
+## Components Verified
+
+| Component | Status | Version | Path |
+| :--- | :--- | :--- | :--- |
+| **Git** | ✅ Installed | 2.53.0 | [C:\Users\INGELYV SPA\AppData\Local\Programs\Git\cmd\git.exe](file:///Users/INGELYV%20SPA/AppData/Local/Programs/Git/cmd/git.exe) |
+| **Node.js** | ✅ Installed | 24.13.1 | [C:\Program Files\nodejs\node.exe](file:///Program%20Files/nodejs/node.exe) |
+| **Python** | ✅ Installed | 3.12.10 | [C:\Users\INGELYV SPA\AppData\Local\Programs\Python\Python312\python.exe](file:///Users/INGELYV%20SPA/AppData/Local/Programs/Python/Python312/python.exe) |
+| **Google Chrome** | ✅ Verified | Official | [C:\Program Files\Google\Chrome\Application\chrome.exe](file:///Program%20Files/Google/Chrome/Application/chrome.exe) |
+
+## PATH Configuration
+The following paths have been confirmed in the system's Environment Variables:
+- **Python**: `...\Python312\` and `...\Python312\Scripts\`
+- **Git**: `...\Git\cmd`
+- **Node.js**: `C:\Program Files\nodejs\`
+
+> [!NOTE]
+> If you open a new terminal window, the commands `git`, `node`, and `python` will be available globally. If they don't work in an existing terminal, simply restart it to refresh the environment.
+
+## Final Verification Results
+```powershell
+# Git Version
+git version 2.53.0.windows.1
+
+# Node.js Version
+v24.13.1
+
+# Python Version
+Python 3.12.10
+```

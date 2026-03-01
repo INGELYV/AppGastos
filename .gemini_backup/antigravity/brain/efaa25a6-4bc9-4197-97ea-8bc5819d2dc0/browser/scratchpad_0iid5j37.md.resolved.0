@@ -1,0 +1,18 @@
+# Task: Test Registration Flow
+
+## Plan
+1. [ ] Navigate to `http://localhost:5173/register`
+2. [ ] Fill in registration form:
+   - Name: "Test User"
+   - Email: "test@example.com"
+   - Password: "12345678"
+   - Confirm Password: "12345678"
+3. [ ] Click "Registrarse"
+4. [ ] Verify redirection to Dashboard (/)
+5. [ ] Capture screenshots and console logs
+6. [ ] Report results
+
+## Findings
+- Registration success: TBD
+- Redirect target: TBD
+- Console errors: TBD

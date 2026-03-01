@@ -1,0 +1,72 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Skip to content
+[0] (27,64)<button class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' />
+[1] (65,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderHome__nkA_U prc-Button-IconButton-fyge7' href='/' />
+[2] (132,64)<span >New repository />
+	New repository
+[3] (620,64)<button aria-label='Search or jump to…' class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ Search-module__searchButton__aiE0a' />
+	[4] (620,64)<span  />
+		[5] (630,64)<span >Type
+to search />
+			Type
+			/
+			to search
+[6] (719,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/copilot' />
+[7] (743,64)<button aria-label='Open Copilot…' class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ CopilotItems-module__CopilotMenu__DVdfE' id='_R_54jpb_' />
+[8] (795,64)<button class='prc-Button-ButtonBase-9n-Xk GlobalCreateMenu-module__actionMenuButton__Hj_iB' id='_R_5jpb_' />
+	[9] (788,64)<span  />
+[10] (836,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/issues' />
+[11] (871,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/pulls' />
+[12] (905,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/repos' />
+[13] (939,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/notifications' />
+[14] (973,64)<button class='prc-Button-ButtonBase-9n-Xk GlobalNavUserMenu-module__anchor__Dcej6 prc-Button-IconButton-fyge7' />
+	[15] (973,64)<img  />
+[16] (500,896)<div  />
+	Create a new repository
+	Repositories contain a project's files and version history.
+	Have a project elsewhere?
+	[17] (688,260)<a class='prc-Link-Link-9ZwDx' href='/new/import'>Import a repository />
+	.
+	Required fields are marked with an asterisk (*).
+	1
+	General
+	[18] (500,508)<fieldset >Repository owner and name />
+		Repository owner and name
+		[19] (223,472)<label class='prc-components-Label-2mrqP' />
+			[20] (223,472)<span  />
+				[21] (219,472)<span >Owner
+(required) />
+					(required)
+				[22] (243,472)<span >* />
+		[23] (255,533)<button aria-label='INGELYV, Owner (Required)' class='prc-Button-ButtonBase-9n-Xk' id='owner-dropdown-header-button' />
+			[24] (247,533)<span  />
+				[25] (259,533)<span >INGELYV />
+		/
+		[26] (382,472)<label class='prc-components-Label-2mrqP' />
+			[27] (382,472)<span  />
+				[28] (377,472)<span >Repository name />
+				[29] (429,472)<span >* />
+		[30] (566,533)<span  />
+			[31] (566,533)<input class='prc-components-Input-IwWrt' id='repository-name-input' />
+	Great repository names are short and memorable. How about
+	[32] (571,617)<button aria-label='Use suggested repository name crispy-couscous' class='prc-Button-ButtonBase-9n-Xk fgColor-success' />
+		[33] (571,617)<span  />
+			[34] (571,617)<span >crispy-couscous />
+	?
+	[35] (232,691)<label class='prc-components-Label-2mrqP'>Description />
+	[36] (500,752)<span  />
+		[37] (500,752)<input class='prc-components-Input-IwWrt' id='_r_c_' />
+	0
+	/
+	350
+	characters
+	2
+	Configuration
+	Choose visibility
+	*
+	Public
+
+</current_dom>

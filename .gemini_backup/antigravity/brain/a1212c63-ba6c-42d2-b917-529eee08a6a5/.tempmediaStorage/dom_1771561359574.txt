@@ -1,0 +1,86 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (178,38)<a href='/clientes/cliente/' />
+	[1] (178,40)<img  />
+[2] (151,124)<a class='nav-link' href='/clientes/cliente/'>Inicio />
+[3] (198,124)<a class='nav-link' href='/clientes/cliente/services/index/'>Servicios />
+[4] (254,124)<a class='nav-link' href='/clientes/plugin/domains/client_main/index/'>Dominios />
+[5] (304,124)<a class='nav-link dropdown-toggle' href='/clientes/order/'>Pedir />
+[6] (352,124)<a class='nav-link dropdown-toggle' href='/clientes/plugin/support_manager/client_main/'>Ayuda />
+[7] (826,124)<a class='nav-link dropdown-toggle' href='#'>INGELYV SpA />
+Mi cuenta
+Cliente #28806
+INGELYV SpA
+INGELYV SpA
+Cochrane 635 Torre A
+Oficina 402
+Concepción, BIO 4070245 CL
+[8] (189,552)<a href='mailto:ingelyv@gmail.com'>ingelyv@gmail.com />
++56.9 5323 9879                                            (Inicio Teléfono)
+[9] (224,661)<a class='btn btn-sm btn-light btn-block' href='/clientes/cliente/main/edit/'>Editar Información />
+	[10] (182,661)<i  />
+Contactos
+No hay contactos adicionales.
+[11] (224,968)<a class='btn btn-sm btn-light btn-block' href='/clientes/cliente/contacts/add/'>Añadir contacto />
+	[12] (187,967)<i  />
+[13] (847,315)<button class='close'>× />
+¡Bienvenido, INGELYV!
+Su cuenta tiene un saldo pendiente de $2,400.00, de los cuales $2,400.00 están vencidos. Le rogamos que efectúe el pago lo antes posible.
+[14] (388,427)<a class='btn btn-warning' href='/clientes/cliente/pay/index/CLP/pastdue/'>Pagos atrasados />
+	[15] (349,427)<i  />
+[16] (385,586)<a href='/clientes/cliente/services/index/active/' />
+	[17] (385,586)<div  />
+		[18] (385,582)<div  />
+			[19] (385,565)<div >2 />
+			[20] (385,617)<div >Servicios />
+[21] (523,586)<a href='/clientes/cliente/invoices/index/open/' />
+	[22] (523,586)<div  />
+		[23] (523,582)<div  />
+			[24] (523,565)<div >1 />
+			[25] (523,617)<div >Facturas />
+[26] (661,586)<a href='/clientes/cliente/plugin/domains/client_main/' />
+	[27] (661,586)<div  />
+		[28] (661,582)<div  />
+			[29] (661,565)<div >0 />
+			[30] (661,617)<div >Dominios />
+[31] (799,586)<a href='/clientes/plugin/support_manager/client_tickets' />
+	[32] (799,586)<div  />
+		[33] (799,582)<div  />
+			[34] (799,565)<div >0 />
+			[35] (799,617)<div >Tickets />
+Facturas
+[36] (350,796)<a class='ajax' href='/clientes/cliente/invoices/index/open/'>Abrir />
+	[37] (360,798)<span >1 />
+[38] (400,796)<a class='ajax' href='/clientes/cliente/invoices/index/closed/'>Cerrado />
+	[39] (416,798)<span >17 />
+[40] (785,798)<a class='btn btn-sm btn-light' href='/clientes/cliente/pay/'>Realizar el pago />
+	[41] (748,797)<i  />
+[42] (844,798)<a class='filter-toggle btn btn-sm btn-light' title='Toggle Filters' />
+	[43] (844,797)<i  />
+[44] (351,852)<a class='ajax' href='/clientes/cliente/invoices/index/open/?sort=id_code&order=desc'>Factura # />
+[45] (399,852)<a class='ajax' href='/clientes/cliente/invoices/index/open/?sort=total&order=desc'>Importe />
+[46] (459,852)<a class='ajax' href='/clientes/cliente/invoices/index/open/?sort=paid&order=desc'>Pagado />
+[47] (500,852)<a class='ajax' href='/clientes/cliente/invoices/index/open/?sort=due&order=desc'>Debido />
+[48] (588,852)<a class='ajax' href='/clientes/cliente/invoices/index/open/?sort=date_billed&order=desc'>Fecha de facturación />
+[49] (695,852)<a class='ajax desc' href='/clientes/cliente/invoices/index/open/?sort=date_due&order=asc'>Fecha de vencimiento />
+Opciones
+[50] (592,896)<tr  />
+	[51] (355,896)<td >294377 />
+	[52] (410,896)<td  />
+		[53] (406,895)<span >$2,400.00 />
+	[54] (462,896)<td  />
+		[55] (458,895)<span >$0.00 />
+	[56] (514,896)<td  />
+		[57] (510,895)<span >$2,400.00 />
+	[58] (595,896)<td >09  feb , 2026 />
+	[59] (702,896)<td >19  feb , 2026 />
+	[60] (806,896)<td  />
+		[61] (792,897)<div  />
+			[62] (785,897)<a class='btn btn-xs btn-light' href='/clientes/cliente/pay/method/118923/'>Pagar />
+				[63] (772,896)<i  />
+			[64] (814,897)<button class='btn btn-xs btn-light dropdown-toggle' />
+Tickets
+
+</current_dom>

@@ -1,0 +1,82 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (97,56)<a class='link-module__Q1NRQq__link flex-1 flex flex-row items-center gap-2 pl-2.5 md:pr-1 py-2 min-w-0 group/owner-breadcrumb' href='/ingelyvs-projects' />
+	[1] (24,56)<span class='avatar-module__rHmbGW__avatar !border-0 after:!border-0' role='img' />
+	[2] (111,56)<span  />
+		[3] (87,56)<span >ingelyv's projects />
+		[4] (162,56)<span  />
+			[5] (162,56)<span >Hobby />
+[6] (199,56)<button class='relative group/scope-button flex-none flex flex-row items-center py-2 h-[inherit] text-left [font:inherit] [-webkit-tap-highlight-color:transparent] bg-transparent text-inherit rounded-[inherit] hover:bg-gray-100 focus-visible:bg-gray-100 cursor-pointer min-w-0 z-10 px-0 gap-0 before:absolute before:-inset-2 before:content-[""] font-medium' />
+[7] (109,147)<button class='relative z-[calc(var(--header-zindex)_+_1)] cursor-pointer overflow-visible border-0 bg-transparent p-0 [webkit-tap-highlight-color:transparent] focus-visible:outline-focus focus-visible:outline-2 focus-visible:outline-offset-[3px] rounded-full md:rounded h-9 w-full md:cursor-text pointer-events-auto' />
+	[8] (109,147)<span  />
+		[9] (22,147)<span  />
+		[10] (109,147)<span >Find… />
+		[11] (196,147)<span  />
+			[12] (196,147)<kbd  />
+				[13] (196,147)<span >F />
+[14] (109,540)<nav class='overflow-x-clip overflow-y-auto pt-2 pb-10 md:py-2 md:h-full overscroll-none max-md:h-[628px] max-md:max-h-[calc(100svh_-_108px)] max-md:shadow-modal max-md:rounded-[16px] max-md:bg-background-100 max-md:dark:bg-gray-100 sidebar-module__J4DTiG__hideScrollbar' scrollable='true' />
+	[15] (109,235)<button class='flex flex-row items-center justify-between p-0 w-full gap-1 rounded cursor-pointer transition-colors [-webkit-tap-highlight-color:transparent] bg-transparent text-gray-900 hover:text-gray-1000 focus-visible:text-gray-1000 hover:bg-gray-100 focus-visible:bg-gray-100 active:bg-gray-200' />
+		[16] (22,235)<div  />
+		[17] (109,235)<div >Settings />
+		[18] (196,235)<div  />
+	[19] (109,315)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 pl-2.5' href='/ingelyvs-projects/app-control-horario/settings/general' />
+		[20] (113,315)<span  />
+			[21] (36,315)<span >General />
+	[22] (109,388)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 pl-2.5' href='/ingelyvs-projects/app-control-horario/settings/build-and-deployment' />
+		[23] (113,388)<span  />
+			[24] (74,388)<span >Build and Deployment />
+	[25] (109,462)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 pl-2.5' href='/ingelyvs-projects/app-control-horario/settings/environments' />
+		[26] (113,462)<span  />
+			[27] (52,462)<span >Environments />
+	[28] (109,536)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 pl-2.5' href='/ingelyvs-projects/app-control-horario/settings/environment-variables' />
+		[29] (113,536)<span  />
+			[30] (75,536)<span >Environment Variables />
+	[31] (109,609)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group bg-gray-200 active:bg-gray-300 pl-2.5' href='/ingelyvs-projects/app-control-horario/settings/git' />
+		[32] (113,609)<span  />
+			[33] (23,609)<span >Git />
+	[34] (109,683)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 pl-2.5' href='/ingelyvs-projects/app-control-horario/settings/deployment-protection' />
+		[35] (113,683)<span  />
+			[36] (77,683)<span >Deployment Protection />
+	[37] (109,757)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 pl-2.5' href='/ingelyvs-projects/app-control-horario/settings/functions' />
+		[38] (113,757)<span  />
+			[39] (42,757)<span >Functions />
+	[40] (109,830)<a class='link-module__Q1NRQq__link flex flex-row items-center h-9 origin-left rounded-md @md-page:rounded group text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 pl-2.5' href='/ingelyvs-projects/app-control-horario/settings/caches' />
+		[41] (113,830)<span  />
+			[42] (36,830)<span >Caches />
+	Redirects
+	Cron Jobs
+[43] (95,949)<button class='group/row relative flex w-full items-center gap-2 h-9 min-w-0 bg-transparent cursor-pointer rounded-md transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-focus focus-visible:-outline-offset-2 pl-2.5 pr-2 after:absolute after:inset-0 after:right-2 after:-bottom-2'>ingelyv />
+	ingelyv
+[44] (194,949)<button aria-label='notifications' class='bell-module__AXcxMG__btn bell-module__AXcxMG__shadow bell-module__AXcxMG__dash' />
+[45] (219,501)<button aria-label='Toggle sidebar' class='absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 size-6 rounded-full bg-background-100 border border-gray-400 grid place-content-center opacity-0 group-hover:opacity-100 cursor-pointer hover:bg-gray-100 hover:border-gray-500 before:absolute before:-inset-x-2 before:-inset-y-6 before:content-[''] [html.sidebar-collapsed_&]:hidden [html.sidebar-gesture-active_&]:!opacity-0 [html.sidebar-gesture-active_&]:pointer-events-none' />
+[46] (303,55)<a class='link-module__Q1NRQq__link flex-1 flex flex-row items-center gap-2 pl-2.5 md:pr-1 py-2 min-w-0 group/owner-breadcrumb' href='/ingelyvs-projects/app-control-horario' />
+	[47] (247,55)<span aria-label='Other' class='avatar-module__rHmbGW__avatar !border-0 after:!border-0 bg-background-100/80 shadow-[0_0_0_1px] shadow-background-100 backdrop-blur-[2px]' role='img' />
+		[48] (247,55)<img  />
+	[49] (316,55)<span  />
+		[50] (316,55)<span >app-control-horario />
+[51] (386,55)<button class='relative group/scope-button flex-none flex flex-row items-center py-2 h-[inherit] text-left [font:inherit] [-webkit-tap-highlight-color:transparent] bg-transparent text-inherit rounded-[inherit] hover:bg-gray-100 focus-visible:bg-gray-100 cursor-pointer min-w-0 z-10 px-0 gap-0 before:absolute before:-inset-2 before:content-[""] font-medium' />
+[52] (415,55)<a aria-label='Back to team view' class='link-module__Q1NRQq__link rounded flex flex-row items-center px-1.5 py-2 bg-transparent cursor-pointer min-w-0 text-gray-900 hover:bg-gray-100 focus-visible:bg-gray-100 hover:text-gray-1000 focus-visible:text-gray-1000 opacity-0 group-hover:opacity-100 focus:opacity-100 transition-[opacity,transform] delay-75 -translate-x-0.5 group-hover:translate-x-0 focus:translate-x-0' href='/ingelyvs-projects/~/settings' title='Back to team view' />
+	[53] (415,55)<span  />
+[54] (587,55)<a class='link-module__Q1NRQq__link text-heading-14 font-medium text-gray-800 hover:text-gray-900 focus-visible:text-gray-900 hover:underline focus-visible:underline active:text-gray-1000' href='/ingelyvs-projects/app-control-horario/settings'>Project Settings />
+Git
+[55] (969,55)<button aria-label='Open page actions menu' class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset geist-new-themed geist-new-tertiary geist-new-tertiary-fill button-module__QyrFCa__tertiary button-module__QyrFCa__shape button-module__QyrFCa__invert' />
+	[56] (969,55)<span  />
+[57] (371,239)<a class='group inline-flex items-center gap-2 text-inherit no-underline' href='#connected-git-repository' />
+	[58] (361,239)<span >Connected Git Repository />
+Seamlessly create Deployments for any commits pushed to your Git repository.
+[59] (609,406)<div role='combobox' />
+	[60] (609,406)<input aria-label='Select a Git Namespace' class='combobox-module__Thgw9a__input combobox-module__Thgw9a__truncate' id='combobox-input-_r_6_' placeholder='Select a Git Namespace' role='searchbox' />
+	[61] (942,406)<button aria-label='Open menu' class='icon-button-module__IwlI7G__iconButton reset-module__ylizOa__reset combobox-module__Thgw9a__iconButton' />
+[62] (621,502)<input aria-label='Search' class='input-module__q7zwrG__input' id='input-_r_b_' placeholder='Search…' />
+[63] (276,502)<label  />
+AppControlHorario
+·
+38m ago
+[64] (911,639)<button class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset button-module__QyrFCa__small button-module__QyrFCa__invert' />
+	[65] (911,639)<span >Connect />
+Missing Git repository?
+[66] (479,723)<span class='link-module__Q1NRQq__link link-module__Q1NRQq__highlight' role='link'>Adjust GitHub App Permissions → />
+
+</current_dom>

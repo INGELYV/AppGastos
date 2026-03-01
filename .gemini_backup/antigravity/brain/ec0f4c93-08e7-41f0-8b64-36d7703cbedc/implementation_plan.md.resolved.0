@@ -1,0 +1,45 @@
+# Database Migration Procedure & Marital Status Implementation
+
+Establish a robust, "official" way to handle database changes and implement the requested "Estado Civil" field.
+
+## User Review Required
+
+> [!IMPORTANT]
+> To allow me to update Supabase directly, I will need the **Service Role Key** (found in Supabase Dashboard -> Settings -> API). You should add it to your [.env](file:///c:/Proyectos/AppControlHorario/.env) as `SUPABASE_SERVICE_ROLE_KEY`. 
+> **Never share this key in public repos.**
+
+## Proposed Changes
+
+### Database Migration System
+
+Establish a official folder structure for schema changes.
+
+#### [NEW] [migrations folder](file:///c:/Proyectos/AppControlHorario/supabase/migrations)
+Create a `supabase/migrations` directory to store timestamped SQL files.
+
+#### [NEW] [20260228124500_add_marital_status.sql](file:///c:/Proyectos/AppControlHorario/supabase/migrations/20260228124500_add_marital_status.sql)
+SQL migration file adding the `marital_status` column.
+
+#### [NEW] [db-sync.js](file:///c:/Proyectos/AppControlHorario/scripts/db-sync.js)
+A utility script to apply pending migrations to Supabase using the Service Role Key.
+
+### Frontend Implementation
+
+#### [MODIFY] [index.ts](file:///c:/Proyectos/AppControlHorario/src/types/index.ts)
+Confirm `marital_status` in the [Profile](file:///c:/Proyectos/AppControlHorario/src/types/index.ts#3-12) interface.
+
+#### [MODIFY] [Profile.tsx](file:///c:/Proyectos/AppControlHorario/src/pages/Profile.tsx)
+Add the dropdown UI for marital status and wiring it to the persistence layer.
+
+## Verification Plan
+
+### Automated Tests
+- No automated tests currently exist for DB schema. I will verify via the sync script output.
+
+### Manual Verification
+1. Run `node scripts/db-sync.js` to apply changes.
+2. Log in to the app.
+3. Go to Profile.
+4. Change "Estado Civil" and Save.
+5. Refresh the page to verify it persisted.
+6. Check Supabase Dashboard to see the value in the table.

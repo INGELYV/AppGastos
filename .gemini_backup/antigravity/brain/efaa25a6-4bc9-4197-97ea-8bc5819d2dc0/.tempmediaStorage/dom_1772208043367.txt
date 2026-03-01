@@ -1,0 +1,33 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Acceder con Google
+Elige una cuenta
+Ir a
+[0] (219,549)<button >GitHub />
+[1] (674,378)<div class='VV3oRb YZVTmd SmR8' role='link' />
+	[2] (674,378)<div  />
+		[3] (674,378)<div  />
+			[4] (532,378)<div  />
+				[5] (532,378)<img  />
+			[6] (691,378)<div  />
+				[7] (691,359)<div >INGELYV />
+				[8] (691,402)<div >ingelyv@gmail.com />
+[9] (674,500)<div class='VV3oRb YZVTmd SmR8' role='link' />
+	[10] (591,500)<div  />
+		[11] (532,500)<div  />
+		[12] (608,500)<div >Usar otra cuenta />
+Antes de usar GitHub, revisa su
+[13] (755,654)<a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>política de privacidad />
+y
+[14] (590,694)<a href='https://docs.github.com/en/site-policy/github-terms/github-terms-of-service'>condiciones del servicio />
+.
+[15] (227,924)<div class='VfPpkd-TkwUic' role='combobox' />
+	Español (Latinoamérica)
+	[16] (227,924)<div  />
+[17] (667,924)<a class='AVAq4d TrZEUc' href='https://support.google.com/accounts?hl=es-419&p=account_iph'>Ayuda />
+[18] (734,924)<a class='AVAq4d TrZEUc' href='https://accounts.google.com/TOS?loc=CL&hl=es-419&privacy=true'>Privacidad />
+[19] (815,924)<a class='AVAq4d TrZEUc' href='https://accounts.google.com/TOS?loc=CL&hl=es-419'>Condiciones />
+
+</current_dom>

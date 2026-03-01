@@ -1,0 +1,93 @@
+# Análisis del Sistema y Plan de Mejoras
+
+Revisión completa de los **27 archivos fuente** del proyecto AppControlHorario.
+
+---
+
+## 🔴 Crítico — Bugs que afectan funcionalidad
+
+### 1. Clock Out no actualiza la UI
+**Archivo:** [TimeTrackingContext.tsx](file:///C:/Proyectos/AppControlHorario/src/contexts/TimeTrackingContext.tsx#L111-L133)
+**Problema:** Al hacer clock out, se actualiza Supabase pero no se llama `refreshCurrentEntry()`. El Dashboard puede quedarse mostrando "Trabajando" en vez de "Fuera de Jornada".
+**Fix:** Agregar `await refreshCurrentEntry()` después del update exitoso en [clockOut()](file:///C:/Proyectos/AppControlHorario/src/contexts/TimeTrackingContext.tsx#111-135).
+
+### 2. "Eliminar Cuenta" solo hace signOut
+**Archivo:** [Profile.tsx](file:///C:/Proyectos/AppControlHorario/src/pages/Profile.tsx#L34-L38)
+**Problema:** El botón dice "Eliminar Cuenta" pero solo ejecuta [signOut()](file:///C:/Proyectos/AppControlHorario/src/contexts/AuthContext.tsx#91-105). Los datos quedan en Supabase.
+**Fix:** Implementar borrado real via Supabase Admin API o marcar como "deshabilitada".
+
+### 3. No hay Error Boundary — un crash en un componente rompe toda la app
+**Problema:** Si algún componente falla (ej: dato corrupto, error de red), la app entera muestra pantalla blanca.
+**Fix:** Agregar un `ErrorBoundary` componente que capture errores y muestre un mensaje amigable.
+
+---
+
+## 🟡 Importante — Redundancias y deuda técnica
+
+### 4. Patrón de fetch duplicado en 3 páginas
+**Archivos:** [Dashboard.tsx](file:///C:/Proyectos/AppControlHorario/src/pages/Dashboard.tsx) (L20-41), [History.tsx](file:///C:/Proyectos/AppControlHorario/src/pages/History.tsx) (L20-39), [Reports.tsx](file:///C:/Proyectos/AppControlHorario/src/pages/Reports.tsx) (L20-43)
+**Problema:** Las 3 páginas tienen el mismo bloque de código: verificar demo mode, hacer `supabase.from('time_entries').select('*, pauses(*)')`, filtrar por fecha.
+**Fix:** Crear un hook `useTimeEntries(options)` que encapsule toda esta lógica. Las páginas solo consumirían `const { entries, loading } = useTimeEntries({ days: 30 })`.
+
+### 5. Dependencia `tailwind-merge` + `clsx` sin uso real
+**Archivo:** [utils.ts](file:///C:/Proyectos/AppControlHorario/src/lib/utils.ts#L1-L6)
+**Problema:** Se importan `clsx` y `tailwind-merge` para crear [cn()](file:///C:/Proyectos/AppControlHorario/src/lib/utils.ts#4-7), pero la app usa CSS vanilla con clases manuales. La función [cn()](file:///C:/Proyectos/AppControlHorario/src/lib/utils.ts#4-7) no se usa en ningún componente.
+**Fix:** Eliminar [cn()](file:///C:/Proyectos/AppControlHorario/src/lib/utils.ts#4-7), `clsx` y `tailwind-merge` del proyecto (~100KB menos en bundle).
+
+### 6. [mock-service.ts](file:///C:/Proyectos/AppControlHorario/src/lib/mock-service.ts) — 295 líneas que ya no necesitas
+**Archivo:** [mock-service.ts](file:///C:/Proyectos/AppControlHorario/src/lib/mock-service.ts)
+**Problema:** Ahora que tienes Supabase real, el modo demo agrega complejidad innecesaria. Cada función en [AuthContext](file:///C:/Proyectos/AppControlHorario/src/contexts/AuthContext.tsx#11-23) y [TimeTrackingContext](file:///C:/Proyectos/AppControlHorario/src/contexts/TimeTrackingContext.tsx#11-22) tiene bifurcaciones `if (demo)` que complican el mantenimiento.
+**Opción A:** Eliminar mock-service y las bifurcaciones demo (app solo funciona con Supabase).
+**Opción B:** Mantenerlo como fallback pero separar la lógica con un patrón Strategy (un `DataService` interface con implementaciones `SupabaseService` y `MockService`).
+
+> [!IMPORTANT]
+> **Recomendación:** Opción A. El modo demo cumplió su función de desarrollo. Con Supabase configurado, mantenerlo solo agrega código muerto y puntos de fallo.
+
+### 7. Tipo [Database](file:///C:/Proyectos/AppControlHorario/src/types/index.ts#59-80) en [types/index.ts](file:///C:/Proyectos/AppControlHorario/src/types/index.ts) sin uso
+**Archivo:** [types/index.ts](file:///C:/Proyectos/AppControlHorario/src/types/index.ts#L58-L79)
+**Problema:** La interfaz [Database](file:///C:/Proyectos/AppControlHorario/src/types/index.ts#59-80) fue removida de [supabase.ts](file:///C:/Proyectos/AppControlHorario/src/lib/supabase.ts) para arreglar errores de build. Ahora queda como código muerto en [types/index.ts](file:///C:/Proyectos/AppControlHorario/src/types/index.ts).
+**Fix:** Eliminarla o regenerarla correctamente con `supabase gen types typescript`.
+
+---
+
+## 🟢 Mejoras de infraestructura y flujo
+
+### 8. Vercel NO tiene auto-deploy desde GitHub
+**Problema:** La CLI de Vercel hizo deploy manual. No se vinculó el repo de GitHub, así que cada cambio requiere ejecutar `npx vercel --prod` manualmente.
+**Fix:** Conectar el repo GitHub en el dashboard de Vercel → Settings → Git → Connect.
+
+### 9. Falta `.env.example`
+**Problema:** Si alguien clona el repo, no sabe qué variables necesita.
+**Fix:** Crear `.env.example` con los placeholders documentados.
+
+### 10. No hay workflow de deploy documentado
+**Problema:** No hay instrucciones claras de cómo hacer cambios y que se publiquen.
+**Fix:** Crear un workflow `.agents/workflows/deploy.md` con los pasos: editar → build local → git push → Vercel auto-deploy.
+
+### 11. Bundle size grande (854 KB JS)
+**Problema:** Vercel warning: chunk > 500 KB. `recharts` es la librería más pesada.
+**Fix:** Implementar code-splitting con `React.lazy()` para las páginas.
+
+---
+
+## 📋 Plan de ejecución propuesto
+
+| Prioridad | Cambio | Archivos | Impacto |
+|:---------:|--------|----------|---------|
+| 🔴 1 | Fix Clock Out UI | [TimeTrackingContext.tsx](file:///C:/Proyectos/AppControlHorario/src/contexts/TimeTrackingContext.tsx) | 1 línea |
+| 🔴 2 | Error Boundary global | `ErrorBoundary.tsx` [NEW], [App.tsx](file:///C:/Proyectos/AppControlHorario/src/App.tsx) | 2 archivos |
+| 🔴 3 | Fix Delete Account | [Profile.tsx](file:///C:/Proyectos/AppControlHorario/src/pages/Profile.tsx), [AuthContext.tsx](file:///C:/Proyectos/AppControlHorario/src/contexts/AuthContext.tsx) | Funcionalidad rota |
+| 🟡 4 | Hook `useTimeEntries` | `hooks/useTimeEntries.ts` [NEW], Dashboard, History, Reports | Reduce duplicación |
+| 🟡 5 | Eliminar tailwind-merge/clsx | [utils.ts](file:///C:/Proyectos/AppControlHorario/src/lib/utils.ts), [package.json](file:///C:/Proyectos/AppControlHorario/package.json) | -100KB bundle |
+| 🟡 6 | Eliminar mock-service | [mock-service.ts](file:///C:/Proyectos/AppControlHorario/src/lib/mock-service.ts) [DELETE], Auth/TimeTracking contexts | -295 líneas |
+| 🟡 7 | Eliminar tipo Database muerto | [types/index.ts](file:///C:/Proyectos/AppControlHorario/src/types/index.ts) | Limpieza |
+| 🟢 8 | Conectar GitHub→Vercel auto-deploy | Dashboard Vercel | Flujo CI/CD |
+| 🟢 9 | `.env.example` + workflow deploy | 2 archivos [NEW] | Documentación |
+| 🟢 10 | Code-splitting con React.lazy | [App.tsx](file:///C:/Proyectos/AppControlHorario/src/App.tsx) | -30% bundle inicial |
+
+## Verificación
+
+- `npx tsc --noEmit` — 0 errores TypeScript
+- `npm run build` — build exitoso
+- `git push` → verificar auto-deploy en Vercel
+- Test manual: login, clock in, pausa, clock out, historial, reportes

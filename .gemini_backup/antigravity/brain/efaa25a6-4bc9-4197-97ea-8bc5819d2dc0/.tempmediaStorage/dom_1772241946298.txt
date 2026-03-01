@@ -1,0 +1,184 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Skip to content
+[0] (27,64)<button class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' />
+[1] (65,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderHome__nkA_U prc-Button-IconButton-fyge7' href='/' />
+[2] (113,64)<a class='styles-module__contextCrumb__IzGIq prc-Breadcrumbs-Item-jcraJ' href='/INGELYV' />
+	[3] (113,64)<span >INGELYV />
+[4] (211,64)<a class='styles-module__contextCrumb__IzGIq prc-Breadcrumbs-Item-jcraJ' href='/INGELYV/AppControlHorario' />
+	[5] (211,64)<span >AppControlHorario />
+[6] (620,64)<button aria-label='Search or jump to…' class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ Search-module__searchButton__aiE0a' />
+	[7] (620,64)<span  />
+		[8] (630,64)<span >Type
+to search />
+			Type
+			/
+			to search
+[9] (719,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/copilot' />
+[10] (743,64)<button aria-label='Open Copilot…' class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ CopilotItems-module__CopilotMenu__DVdfE' id='_R_54jpb_' />
+[11] (795,64)<button class='prc-Button-ButtonBase-9n-Xk GlobalCreateMenu-module__actionMenuButton__Hj_iB' id='_R_5jpb_' />
+	[12] (788,64)<span  />
+[13] (836,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/issues' />
+[14] (871,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/pulls' />
+[15] (905,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/repos' />
+[16] (939,64)<a class='prc-Button-ButtonBase-9n-Xk styles-module__appHeaderButton__axedQ prc-Button-IconButton-fyge7' href='/notifications' />
+[17] (973,64)<button class='prc-Button-ButtonBase-9n-Xk GlobalNavUserMenu-module__anchor__Dcej6 prc-Button-IconButton-fyge7' />
+	[18] (973,64)<img  />
+Repository navigation
+[19] (45,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario' />
+	[20] (27,151)<span  />
+	[21] (55,151)<span >Code />
+[22] (116,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/issues' />
+	[23] (96,151)<span  />
+	[24] (126,151)<span >Issues />
+[25] (207,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/pulls' />
+	[26] (169,151)<span  />
+	[27] (218,151)<span >Pull requests />
+[28] (303,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/actions' />
+	[29] (279,151)<span  />
+	[30] (313,151)<span >Actions />
+[31] (386,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/projects' />
+	[32] (361,151)<span  />
+	[33] (396,151)<span >Projects />
+[34] (460,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/wiki' />
+	[35] (445,151)<span  />
+	[36] (470,151)<span >Wiki />
+[37] (535,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/security' />
+	[38] (509,151)<span  />
+	[39] (545,151)<span >Security />
+[40] (618,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/pulse' />
+	[41] (594,151)<span  />
+	[42] (628,151)<span >Insights />
+[43] (702,151)<a class='prc-components-UnderlineItem-7fP-n' href='/INGELYV/AppControlHorario/settings' />
+	[44] (677,151)<span  />
+	[45] (712,151)<span >Settings />
+Editing  README.md in AppControlHorario
+[46] (24,263)<button class='prc-Button-ButtonBase-9n-Xk react-tree-toggle-button-with-indicator position-relative ExpandFileTreeButton-module__expandButton__hDOcv ExpandFileTreeButton-module__filesButtonBreakpoint__zEvz3 fgColor-muted prc-Button-IconButton-fyge7' />
+Breadcrumbs
+[47] (104,263)<a class='Breadcrumb-module__repoLink__O2Nbs prc-Link-Link-9ZwDx' href='/INGELYV/AppControlHorario/tree/main'>AppControlHorario />
+/
+[48] (263,263)<span  />
+	[49] (263,263)<input aria-label='File name' class='prc-components-Input-IwWrt' placeholder='Name your file...' />
+in
+[50] (376,263)<a class='prc-BranchName-BranchName-CMTaU' href='/INGELYV/AppControlHorario/tree/main'>main />
+[51] (810,263)<a class='prc-Button-ButtonBase-9n-Xk BlobEditor-module__Button_1__KzEo4' href='/INGELYV/AppControlHorario/blob/main/README.md' />
+	[52] (810,263)<span  />
+		[53] (810,263)<span >Cancel changes />
+Commit changes...
+[54] (38,374)<button class='prc-SegmentedControl-Button-E48xz' />
+	[55] (38,374)<span  />
+		[56] (38,374)<div >Edit />
+[57] (92,374)<button class='prc-SegmentedControl-Button-E48xz' />
+	[58] (92,374)<span  />
+		[59] (92,374)<div >Preview />
+Indent mode
+[60] (803,374)<span  />
+	[61] (800,374)<select aria-label='Indent mode' class='prc-Select-Select-dJWwD' id='_r_27_' />
+Indent size
+[62] (869,374)<span  />
+	[63] (866,374)<select aria-label='Indent size' class='prc-Select-Select-dJWwD' id='_r_28_' />
+Line wrap mode
+[64] (941,374)<span  />
+	[65] (938,374)<select aria-label='Line wrap mode' class='prc-Select-Select-dJWwD' id='_r_29_' />
+Editing README.md file contents
+[66] (500,846)<div  />
+	[67] (500,812)<div class='cm-scroller' role='region' scrollable='true' />
+		[68] (33,456)<div >1 />
+		[69] (33,496)<div >2 />
+		[70] (33,536)<div >3 />
+		[71] (33,576)<div >4 />
+		[72] (33,616)<div >5 />
+		[73] (33,656)<div >6 />
+		[74] (33,715)<div >7 />
+		[75] (33,775)<div >8 />
+		[76] (33,815)<div >9 />
+		[77] (33,855)<div >10 />
+		11
+		12
+		13
+		[78] (516,456)<div  />
+			[79] (71,455)<span ># />
+			[80] (147,455)<span >React + TypeScript + Vite />
+		[81] (516,496)<div  />
+		[82] (516,536)<div >This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules. />
+		[83] (516,576)<div  />
+		[84] (516,616)<div >Currently, two official plugins are available: />
+		[85] (516,656)<div  />
+		[86] (516,715)<div >uses
+(or
+when used in
+) for Fast Refresh />
+			[87] (71,694)<span >- />
+			[88] (83,694)<span >[ />
+			[89] (142,694)<span >@vitejs/plugin-react />
+			[90] (201,694)<span >] />
+			[91] (206,694)<span >( />
+			[92] (420,694)<span >https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react />
+			[93] (634,694)<span >) />
+			[94] (673,694)<span >[ />
+			[95] (690,694)<span >Babel />
+			[96] (707,694)<span >] />
+			[97] (713,694)<span >( />
+			[98] (769,694)<span >https://babeljs.io/ />
+			[99] (825,694)<span >) />
+			[100] (859,694)<span >[ />
+			[101] (870,694)<span >oxc />
+			[102] (881,694)<span >] />
+			[103] (71,734)<span >( />
+			[104] (114,734)<span >https://oxc.rs />
+			[105] (156,734)<span >) />
+			[106] (240,734)<span >[ />
+			[107] (279,734)<span >rolldown-vite />
+			[108] (319,734)<span >] />
+			[109] (324,734)<span >( />
+			[110] (414,734)<span >https://vite.dev/guide/rolldown />
+			[111] (504,734)<span >) />
+		[112] (516,775)<div >uses
+for Fast Refresh />
+			[113] (71,774)<span >- />
+			[114] (83,774)<span >[ />
+			[115] (153,774)<span >@vitejs/plugin-react-swc />
+			[116] (223,774)<span >] />
+			[117] (229,774)<span >( />
+			[118] (454,774)<span >https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc />
+			[119] (679,774)<span >) />
+			[120] (718,774)<span >[ />
+			[121] (729,774)<span >SWC />
+			[122] (741,774)<span >] />
+			[123] (746,774)<span >( />
+			[124] (791,774)<span >https://swc.rs/ />
+			[125] (836,774)<span >) />
+		[126] (516,815)<div  />
+		[127] (516,855)<div  />
+			[128] (74,854)<span >## />
+			[129] (122,854)<span >React Compiler />
+		The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see
+		[
+		this documentation
+		]
+		(
+		https://react.dev/learn/react-compiler/installation
+		)
+		.
+	[130] (500,907)<div >Use
+to toggle the
+key moving focus. Alternatively, use
+then
+to move to the next interactive element on the page. />
+		Use
+		Control + Shift + m
+		to toggle the
+		tab
+		key moving focus. Alternatively, use
+		esc
+		then
+		tab
+		to move to the next interactive element on the page.
+Attach files by
+dragging & dropping,
+selecting or pasting them.
+[131] (974,971)<a class='Link--muted position-relative d-inline' href='https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax' />
+
+</current_dom>

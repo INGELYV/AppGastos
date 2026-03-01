@@ -1,0 +1,36 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (68,69)<a class='flex items-center gap-4 text-primary group cursor-pointer no-underline' href='index.html' />
+	[1] (68,69)<img  />
+[2] (394,69)<a class='nav-link text-sm font-medium text-gray-600 hover:text-primary transition-colors nav-link-active' href='index.html'>Inicio />
+[3] (446,69)<a class='nav-link text-sm font-medium text-gray-600 hover:text-primary transition-colors' href='servicios.html'>Servicios />
+[4] (507,69)<a class='nav-link text-sm font-medium text-gray-600 hover:text-primary transition-colors' href='nosotros.html'>Nosotros />
+[5] (568,69)<a class='nav-link text-sm font-medium text-gray-600 hover:text-primary transition-colors' href='contacto.html'>Contacto />
+[6] (918,69)<a class='hidden md:flex h-10 px-6 items-center justify-center bg-primary text-white text-sm font-bold uppercase tracking-wider hover:bg-primary-light transition-colors rounded-sm shadow-md no-underline' href='https://wa.me/56948004882?text=Hola%20INGELYV%2C%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n'>Cotizar />
+Nuestras
+                            Capacidades
+Soluciones Integrales
+Combinamos experiencia técnica con visión de negocios para
+                        entregar resultados que perduran.
+business_center
+Consultoría
+Optimización de procesos empresariales y
+                            formalización técnica para escalar su negocio al siguiente nivel.
+[7] (233,768)<a class='text-accent-orange font-bold text-sm uppercase tracking-wider flex items-center gap-1 hover:gap-2 transition-all no-underline' href='servicios.html'>Ver detalles />
+	[8] (204,768)<span >arrow_forward />
+architecture
+Ingeniería
+Diseño estructural, planificación y
+                            ejecución de obras civiles con los más altos estándares de calidad.
+[9] (500,768)<a class='text-accent-orange font-bold text-sm uppercase tracking-wider flex items-center gap-1 hover:gap-2 transition-all no-underline' href='servicios.html'>Ver detalles />
+	[10] (472,768)<span >arrow_forward />
+content_paste_search
+Gestión
+Administración experta de licitaciones
+                            complejas y supervisión técnica de proyectos industriales.
+[11] (767,768)<a class='text-accent-orange font-bold text-sm uppercase tracking-wider flex items-center gap-1 hover:gap-2 transition-all no-underline' href='servicios.html'>Ver detalles />
+	[12] (739,768)<span >arrow_forward />
+
+</current_dom>

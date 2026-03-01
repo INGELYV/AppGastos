@@ -1,0 +1,5 @@
+{
+  "artifactType":  "ARTIFACT_TYPE_TASK",
+  "summary":  "Created the initial task.md checklist for AppGastos based on the Master Blueprint, including project initialization, Supabase setup, core architecture, and deployment.",
+  "updatedAt":  "2026-02-28T17:19:42.914978800Z"
+}

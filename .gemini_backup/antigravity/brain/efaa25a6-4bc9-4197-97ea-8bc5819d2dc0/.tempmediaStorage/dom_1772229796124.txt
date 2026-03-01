@@ -1,0 +1,17 @@
+[0] (948,64)<a class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset button-module__QyrFCa__secondary button-module__QyrFCa__small button-module__QyrFCa__invert' href='/signup' id='header-sign-up-btn' role='link' />
+	[1] (948,64)<span  />
+		[2] (948,64)<p >Sign Up />
+Log in to Vercel
+Continue
+with Email
+Continue
+with
+Google
+Continue
+with
+GitHub
+Continue
+with
+Apple
+Continue
+with SAML SSO

@@ -1,0 +1,133 @@
+[0] (500,501)<div  />
+	[1] (21,47)<a class='items-center justify-center flex-shrink-0 hidden md:flex' href='/dashboard/org/jxzurusvxhswukzbhzoq' />
+		[2] (21,47)<img  />
+	[3] (109,47)<a class='flex items-center gap-2 flex-shrink-0 text-sm' href='/dashboard/org/jxzurusvxhswukzbhzoq' />
+		[4] (99,47)<span >INGELYV />
+		[5] (146,47)<div >Free />
+	[6] (176,47)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs h-[26px] px-1.5 py-4 [&_svg]:w-5 [&_svg]:h-5 ml-1' />
+		[7] (176,47)<div  />
+	[8] (258,47)<a class='flex items-center gap-2 flex-shrink-0 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile' />
+		[9] (268,47)<span >control-horario />
+	[10] (323,47)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs h-[26px] px-1.5 py-4 [&_svg]:w-5 [&_svg]:h-5 ml-1' />
+		[11] (323,47)<div  />
+	[12] (405,47)<a class='flex items-center gap-2 flex-shrink-0 ' href='/dashboard/project/sigovpdgkqnliwpuaile' />
+		[13] (368,47)<span >main />
+		[14] (421,48)<div >Production />
+	[15] (470,47)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs h-[26px] px-1.5 py-4 [&_svg]:w-5 [&_svg]:h-5 ml-1' />
+		[16] (470,47)<div  />
+	[17] (530,47)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground bg-alternative dark:bg-muted hover:bg-selection border-strong hover:border-stronger focus-visible:outline-brand-600 data-[state=open]:bg-selection data-[state=open]:outline-brand-600 data-[state=open]:border-button-hover text-xs px-2.5 py-1 h-[26px] rounded-full pointer-events-auto' />
+		[18] (507,47)<div  />
+		[19] (539,47)<span  />
+			[20] (539,47)<span >Connect />
+	[21] (672,47)<span class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs px-2.5 py-1 rounded-full h-[32px] text-foreground-light hover:text-foreground' />
+		[22] (672,47)<span >Feedback />
+	[23] (765,47)<button class='px-4 py-2 whitespace-nowrap border-input text-sm hover:bg-accent hover:text-accent-foreground ring-offset-background disabled:pointer-events-none disabled:opacity-50 group flex-grow h-[30px] pl-1.5 md:pl-2 pr-1 items-center justify-between text-foreground-lighter border hover:bg-opacity-100 hover:border-stronger focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-border-strong focus-visible:ring-offset-1 focus-visible:ring-offset-background transition hidden md:flex md:min-w-32 xl:min-w-32 rounded-full bg-transparent [&_.command-shortcut>div]:border-none [&_.command-shortcut>div]:pr-2 [&_.command-shortcut>div]:bg-transparent [&_.command-shortcut>div]:text-foreground-lighter' />
+		[24] (751,47)<div  />
+			[25] (760,47)<p >Search... />
+		[26] (801,47)<div  />
+			[27] (801,47)<div  />
+				[28] (805,47)<span >K />
+	[29] (840,47)<button class='relative cursor-pointer space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground bg-transparent border-strong hover:border-foreground-muted focus-visible:outline-border-strong data-[state=open]:border-stronger data-[state=open]:outline-border-strong text-xs rounded-full w-[32px] h-[32px] flex items-center justify-center p-0 group pointer-events-auto' id='help-dropdown-button' />
+		[30] (840,47)<span  />
+	[31] (874,47)<button class='relative cursor-pointer space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground bg-transparent border-strong hover:border-foreground-muted focus-visible:outline-border-strong data-[state=open]:border-stronger data-[state=open]:outline-border-strong text-xs rounded-full w-[32px] h-[32px] flex items-center justify-center p-0 group pointer-events-auto' id='advisor-center-trigger' />
+		[32] (874,47)<span  />
+	[33] (908,47)<button class='relative cursor-pointer space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border bg-transparent border-strong hover:border-foreground-muted focus-visible:outline-border-strong data-[state=open]:border-stronger data-[state=open]:outline-border-strong text-xs rounded-full w-[32px] h-[32px] flex items-center justify-center p-0 text-foreground-light hover:text-foreground pointer-events-auto' id='editor-trigger' />
+		[34] (908,47)<span  />
+	[35] (942,47)<button class='relative cursor-pointer space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground bg-transparent border-strong hover:border-foreground-muted focus-visible:outline-border-strong data-[state=open]:border-stronger data-[state=open]:outline-border-strong text-xs rounded-full w-[32px] h-[32px] flex items-center justify-center p-0 pointer-events-auto' id='assistant-trigger' />
+		[36] (942,47)<span  />
+			[37] (942,47)<div  />
+				[38] (942,47)<div  />
+	[39] (976,47)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 text-foreground bg-alternative dark:bg-muted hover:bg-selection border-strong hover:border-stronger focus-visible:outline-brand-600 data-[state=open]:bg-selection data-[state=open]:outline-brand-600 data-[state=open]:border-button-hover text-xs border flex-shrink-0 [&>span]:flex px-0 py-0 rounded-full overflow-hidden h-8 w-8' id='radix-:r2b:' />
+		[40] (976,47)<span  />
+			[41] (976,47)<figure  />
+	[42] (20,143)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile'>Project Overview />
+		Project Overview
+	[43] (20,211)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/editor'>Table Editor />
+		Table Editor
+	[44] (20,279)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/sql'>SQL Editor />
+		SQL Editor
+	[45] (20,392)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/database/schemas'>Database />
+		Database
+	[46] (20,460)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/auth/users'>Authentication />
+		Authentication
+	[47] (20,528)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/storage/files'>Storage />
+		Storage
+	[48] (20,595)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/functions'>Edge Functions />
+		Edge Functions
+	[49] (20,663)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/realtime/inspector'>Realtime />
+		Realtime
+	[50] (20,777)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/advisors/security'>Advisors />
+		Advisors
+	[51] (20,844)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/observability'>Observability />
+		Observability
+	[52] (20,912)<a class='peer/menu-button flex w-full items-center gap-2 overflow-hidden rounded-md py-2 px-1.5 text-left outline-none ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-[[data-sidebar=menu-action]]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-5 [&>svg]:shrink-0 text-foreground-lighter data-[active=true]:text-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 group-data-[collapsible=icon]:!size-8 group-data-[collapsible=icon]:!pl-1.5 group-data-[collapsible=icon]:!pr-2 text-sm' href='/dashboard/project/sigovpdgkqnliwpuaile/logs/explorer'>Logs />
+		Logs
+	Integrations
+	[53] (20,959)<button class='relative justify-center cursor-pointer inline-flex items-center space-x-2 text-center font-regular ease-out duration-200 rounded-md outline-none transition-all outline-0 focus-visible:outline-4 focus-visible:outline-offset-1 border text-foreground hover:bg-surface-300 shadow-none focus-visible:outline-border-strong data-[state=open]:bg-surface-300 data-[state=open]:outline-border-strong border-transparent text-xs py-1 h-[26px] w-min px-1.5 mx-0.5' id='radix-:r2f:' />
+		[54] (20,959)<div  />
+	Integrations
+	Explore
+	[55] (150,323)<a class='block' href='/dashboard/project/sigovpdgkqnliwpuaile/integrations' />
+		[56] (150,323)<li class='cursor-pointer flex space-x-3 items-center outline-none focus-visible:ring-1 ring-foreground-muted focus-visible:z-10 group px-3 py-1 font-normal border-default group-hover:border-foreground-muted' role='menuitem' />
+			[57] (150,323)<span  />
+				[58] (150,323)<div  />
+					[59] (150,323)<div  />
+						[60] (150,323)<span >All />
+	[61] (150,378)<a class='block' href='/dashboard/project/sigovpdgkqnliwpuaile/integrations?category=wrapper' />
+		[62] (150,378)<li class='cursor-pointer flex space-x-3 items-center outline-none focus-visible:ring-1 ring-foreground-muted focus-visible:z-10 group px-3 py-1 font-normal border-default group-hover:border-foreground-muted' role='menuitem' />
+			[63] (150,378)<span  />
+				[64] (150,378)<div  />
+					[65] (150,378)<div  />
+						[66] (150,378)<span >Wrappers />
+	[67] (150,434)<a class='block' href='/dashboard/project/sigovpdgkqnliwpuaile/integrations?category=postgres_extension' />
+		[68] (150,434)<li class='cursor-pointer flex space-x-3 items-center outline-none focus-visible:ring-1 ring-foreground-muted focus-visible:z-10 group px-3 py-1 font-normal border-default group-hover:border-foreground-muted' role='menuitem' />
+			[69] (150,434)<span  />
+				[70] (150,434)<div  />
+					[71] (150,434)<div  />
+						[72] (150,434)<span >Postgres Modules />
+	Installed
+	[73] (150,647)<a class='block' href='/dashboard/project/sigovpdgkqnliwpuaile/integrations/data_api/overview' />
+		[74] (150,647)<li class='cursor-pointer flex space-x-3 items-center outline-none focus-visible:ring-1 ring-foreground-muted focus-visible:z-10 group py-1 font-semibold text-foreground-muted z-10' role='menuitem' />
+			[75] (72,647)<div  />
+				[76] (72,647)<div  />
+			[77] (165,647)<span  />
+				[78] (165,647)<div  />
+					[79] (165,647)<div  />
+						[80] (165,647)<span >Data API />
+	[81] (150,711)<a class='block' href='/dashboard/project/sigovpdgkqnliwpuaile/integrations/graphiql/overview' />
+		[82] (150,711)<li class='cursor-pointer flex space-x-3 items-center outline-none focus-visible:ring-1 ring-foreground-muted focus-visible:z-10 group py-1 font-normal border-default group-hover:border-foreground-muted' role='menuitem' />
+			[83] (72,711)<div  />
+				[84] (72,711)<div  />
+					[85] (72,711)<img  />
+			[86] (165,711)<span  />
+				[87] (165,711)<div  />
+					[88] (165,711)<div  />
+						[89] (165,711)<span >GraphQL />
+	[90] (150,775)<a class='block' href='/dashboard/project/sigovpdgkqnliwpuaile/integrations/vault/overview' />
+		[91] (150,775)<li class='cursor-pointer flex space-x-3 items-center outline-none focus-visible:ring-1 ring-foreground-muted focus-visible:z-10 group py-1 font-normal border-default group-hover:border-foreground-muted' role='menuitem' />
+			[92] (72,775)<div  />
+				[93] (72,775)<div  />
+			[94] (165,775)<span  />
+				[95] (165,775)<div  />
+					[96] (165,775)<div  />
+						[97] (148,775)<span >Vault />
+						[98] (223,775)<div >beta />
+	[99] (630,548)<main class='h-full flex flex-col flex-1 w-full overflow-y-auto overflow-x-hidden @container' scrollable='true' />
+		[100] (308,159)<a class='transition-colors underline lg:no-underline hover:text-foreground' href='/dashboard/project/sigovpdgkqnliwpuaile/integrations'>Integrations />
+		Data API
+		Data API
+		Auto-generate an API directly from your database schema
+		[101] (306,390)<a href='/dashboard/project/sigovpdgkqnliwpuaile/integrations/data_api/overview'>Overview />
+		[102] (371,390)<a href='/dashboard/project/sigovpdgkqnliwpuaile/integrations/data_api/settings'>Settings />
+		[103] (423,390)<a href='/dashboard/project/sigovpdgkqnliwpuaile/integrations/data_api/docs'>Docs />
+		BUILT BY
+		Supabase
+		DOCS
+		[104] (431,571)<a class='text-foreground-light hover:text-foreground text-sm flex items-center gap-2' href='https://supabase.com/docs/guides/api'>Supabase Docs />
+		WEBSITE
+		[105] (555,570)<a class='text-foreground-light hover:text-foreground text-sm' href='https://supabase.com'>supabase.com />
+		The Supabase Data API exposes REST endpoints for your project's databases, including read replicas
+and load balancers.
+		Configure the API base URL, custom domains, and PostgREST settings for your project.
+		[106] (323,795)<button class='text-foreground-light hover:text-foreground underline text-sm'>Read more />
+		API URL

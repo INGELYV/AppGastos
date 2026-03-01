@@ -1,0 +1,42 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+This site uses tracking technologies. You may opt in or opt out of the use of these technologies.
+[0] (52,906)<button class='fides-banner-button fides-banner-button-primary fides-reject-all-button' id='fides-reject-all-button' />
+	[1] (52,906)<span >Deny />
+[2] (126,906)<button class='fides-banner-button fides-banner-button-primary fides-accept-all-button' id='fides-accept-all-button' />
+	[3] (126,906)<span >Accept all />
+[4] (300,906)<button class='fides-banner-button fides-banner-button-tertiary fides-manage-preferences-button' id='fides-manage-preferences-button' />
+	[5] (300,906)<span >Consent Settings />
+[6] (40,55)<a aria-label='Back to Dashboard' class='link-module__Q1NRQq__link flex flex-row items-center gap-3 px-4 text-gray-900 hover:text-gray-1000 focus-visible:text-gray-1000' href='/dashboard' />
+	[7] (51,55)<span >Back />
+New Project
+[8] (971,55)<button class='group/row relative flex items-center gap-2 h-9 min-w-0 bg-transparent cursor-pointer rounded-md transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-focus focus-visible:-outline-offset-2 w-9 justify-center' />
+	[9] (971,55)<span aria-label='Avatar for ingelyv' class='avatar-module__rHmbGW__avatar !border-0 after:!border-0' role='img' />
+Let's build something new
+[10] (891,279)<button class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset collaboration-button-module__orOYuq__button button-module__QyrFCa__secondary button-module__QyrFCa__invert' />
+	[11] (891,279)<span >Collaborate on a Pro Trial />
+[12] (521,414)<input aria-label='Git Repository URL' class='input-module__q7zwrG__input w-full' id='input-_R_1j4lavliv5u5ac6lb_' placeholder='Enter a Git repository URL to deploy…' />
+[13] (34,414)<label  />
+Import Git Repository
+Clone Template
+[14] (850,702)<button class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset geist-new-themed geist-new-tertiary geist-new-tertiary-fill button-module__QyrFCa__tertiary button-module__QyrFCa__small button-module__QyrFCa__invert' />
+	[15] (850,702)<span  />
+		[16] (850,702)<div >Filter />
+[17] (937,702)<a class='button-module__QyrFCa__base reset-module__ylizOa__reset button-module__QyrFCa__button reset-module__ylizOa__reset geist-new-themed geist-new-tertiary geist-new-tertiary-fill button-module__QyrFCa__tertiary button-module__QyrFCa__small button-module__QyrFCa__invert' href='/new/ingelyvs-projects/templates' role='link' />
+	[18] (928,702)<span >Browse />
+		[19] (950,702)<span >All />
+	[20] (973,702)<span  />
+[21] (639,981)<a class='link-module__Q1NRQq__link group relative w-full h-[200px] border border-solid border-gray-300 bg-background-100 rounded-md overflow-hidden transition-all duration-100 ease-out justify-self-start focus-visible:outline-none focus-visible:shadow-focus-ring min-w-[220px]' href='/new/clone?demo-description=Get%20started%20with%20Next.js%20and%20React%20in%20seconds.&demo-image=%2F%2Fimages.ctfassets.net%2Fe5382hct74si%2F1aHobcZ8H6WY48u5CMXlOe%2F0f0efe6bd469985b692555fbcad1cc01%2Fnextjs-template.png&demo-title=Next.js%20Boilerplate&demo-url=https%3A%2F%2Fnextjs-template.vercel.app%2F&from=templates&project-name=Next.js%20Boilerplate&repository-name=nextjs-boilerplate&repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fvercel%2Ftree%2Fmain%2Fexamples%2Fnextjs&teamSlug=ingelyvs-projects' />
+	[22] (639,891)<div  />
+		[23] (616,847)<div  />
+			[24] (605,847)<h3 >Next.js Boilerplate />
+		[25] (639,919)<div >Get started with Next.js and React in seconds. />
+[26] (875,981)<a class='link-module__Q1NRQq__link group relative w-full h-[200px] border border-solid border-gray-300 bg-background-100 rounded-md overflow-hidden transition-all duration-100 ease-out justify-self-start focus-visible:outline-none focus-visible:shadow-focus-ring min-w-[220px]' href='/new/clone?demo-description=A%20full-featured%2C%20hackable%20Next.js%20AI%20chatbot%20built%20by%20Vercel&demo-image=%2F%2Fimages.ctfassets.net%2Fe5382hct74si%2F4cmiDM859wtut7XeG0iFYq%2F953f071e4556b8a07bcab042f3a08db3%2FUntitled_design__17_.png&demo-title=Chatbot&demo-url=https%3A%2F%2Fchatbot.ai-sdk.dev%2Fdemo&env=AUTH_SECRET&envDescription=Set%20a%20random%20secret%20to%20use%20for%20authentication.&from=templates&products=%255B%257B%2522type%2522%253A%2522integration%2522%252C%2522protocol%2522%253A%2522storage%2522%252C%2522productSlug%2522%253A%2522neon%2522%252C%2522integrationSlug%2522%253A%2522neon%2522%257D%252C%257B%2522type%2522%253A%2522integration%2522%252C%2522protocol%2522%253A%2522storage%2522%252C%2522productSlug%2522%253A%2522upstash-kv%2522%252C%2522integrationSlug%2522%253A%2522upstash%2522%257D%252C%257B%2522type%2522%253A%2522blob%2522%257D%255D&project-name=Chatbot&repository-name=chatbot&repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fchatbot&skippable-integrations=1&teamSlug=ingelyvs-projects' />
+	[27] (875,891)<div  />
+		[28] (821,847)<div  />
+			[29] (810,847)<h3 >Chatbot />
+		[30] (875,919)<div >A full-featured, hackable Next.js AI chatbot built by Vercel />
+
+</current_dom>

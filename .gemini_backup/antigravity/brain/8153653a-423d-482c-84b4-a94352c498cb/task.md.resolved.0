@@ -1,0 +1,6 @@
+# Remove NotebookLM MCP
+
+- [x] Remove NotebookLM MCP configuration from [mcp_config.json](file:///C:/Users/INGELYV%20SPA/.gemini/antigravity/mcp_config.json) (Done)
+- [ ] Uninstall `notebooklm-mcp-server` via `uv`
+- [ ] Delete `C:\Users\INGELYV SPA\.notebooklm-mcp` directory (cookies, profiles, auth)
+- [ ] Delete `d:\Mi unidad\1. INGELYV SPA\1.4 AUT INGELYV\PROYECTOS ANTIGRAVITY\NOTEBOOKLM` directory (custom scripts)

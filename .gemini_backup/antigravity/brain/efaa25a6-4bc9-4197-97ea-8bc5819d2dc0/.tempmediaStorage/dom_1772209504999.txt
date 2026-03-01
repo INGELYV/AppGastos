@@ -1,0 +1,46 @@
+Contents
+Repository contents, commits, branches, downloads, releases, and merges.
+Learn more.
+Access:
+Read and write
+Metadata
+Required
+Search repositories, list collaborators, and access repository metadata.
+Learn more.
+Access: Read-only
+Generate token
+Cancel
+This token will be ready for use immediately.
+New personal access token
+[0] (752,215)<button aria-label='Close' class='close-button Overlay-closeButton focus-visible' />
+Your new personal access token
+Antigravity CLI
+will be ready for use immediately.
+            It will expire on
+Sunday, March 29, 2026
+.
+Antigravity CLI grants you
+2 permissions for
+              1 repository:
+Contents
+Read and write
+Metadata
+Read-only
+[1] (619,770)<button class='Button--secondary Button--medium Button' />
+	[2] (619,770)<span  />
+		[3] (619,770)<span >Cancel />
+[4] (707,770)<button class='Button--primary Button--medium Button' />
+	[5] (707,770)<span  />
+		[6] (707,770)<span >Generate token />
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
